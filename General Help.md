@@ -1,0 +1,18 @@
+Welcome to Woodwalkers, based on Identity by Draylar, written by To_Craft.
+Thank you to Supporters of this project!
+
+### Experiencing an issue or want to post suggestions?
+Reach out to the [Woodwalkers GitHub repository](https://github.com/ToCraft/woodwalkers-mod).
+
+### Using Abilities
+To use a mob's ability, press the R key.
+A cooldown indicator will appear in the bottom-right of the screen to show you when the ability can be used again.
+For a full list of abilities, visit [Abilities in the wiki](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities).
+
+### Configuring Woodwalkers
+Visit the config file at `/config/walkers.json5` to control all elements of the mod.
+
+### Credits
+General: `Draylar, x64architecture, Pyrofab, AllanChain, James103, lawleagle`
+
+Translators: Right now just me (`To_Craft`), but YOU are welcome the help! There's even a custom texture for devs o.O"
