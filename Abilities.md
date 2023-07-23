@@ -1,0 +1,127 @@
+Many mobs have some cool abilities, which are usable by pressing the "R" key. Some do damage, other simply allow you to eat grass!
+
+To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entity IDs can be mapped to integers representing their ability cooldown in ticks.
+
+***
+
+### Blaze
+
+**Cooldown:** 1s
+
+*Shoots a baby fireball in the direction you are looking at. Cook those Cows with style!*
+
+***
+
+### Cow
+
+**Cooldown:** 1s
+
+*Clear your effects like you drank a Milk Bucket!*
+
+***
+
+### Creeper
+
+**Cooldown:** 10s
+
+*Summons an explosion around yourself... don't worry, it doesn't kill you, and blocks won't break. Just don't use it around pets.*
+
+***
+
+### Ender Dragon
+
+**Cooldown:** 20s
+
+*Fire a Dragon Fireball, which deals AOE damage.*
+
+***
+
+### Enderman
+
+**Cooldown:** 10s
+
+*What did you think it would do? Click to teleport in the direction you're looking at.*
+
+***
+
+### Endermite
+
+**Cooldown:** 1s
+
+*Like the Enderman, but your teleported to a random position near you.*
+
+***
+
+### Evoker
+
+**Cooldown:** 0.5s
+
+*Simply summons armor-piercing fangs.*
+
+***
+
+### Ghast
+
+**Cooldown:** 5s
+
+*Shoots a Fire Charge in your facing direction that goes boom on impact. Perfect for annoying your friends running across bridges in The Nether.*
+
+***
+
+### Llama
+
+**Cooldown:** 1s
+
+*Spit on your foes!*
+
+***
+
+### Sheep
+
+**Cooldown:** 1s
+
+*Ever wanted to eat some grass?*
+
+***
+
+### Snow Golem
+
+**Cooldown:** 0.5s
+
+*Shoot a barrage of snowballs at your enemy!*
+
+***
+
+### Warden
+
+**Cooldown:** 10s
+
+*Make a sonic boom!*
+
+***
+
+### Witch
+
+**Cooldown:** 10s
+
+*Throw a harmful potion at your foe! Possible potions are: **Potion of Harming**, **Potion of Poison**, **Potion of Slowness** & **Potion of Weakness***
+
+***
+
+### Wither
+
+**Cooldown:** 10s
+
+*Fire a non-destructive Wither Skull that deals massive damage to foes.*
+
+***
+
+### Wolf
+
+**Cooldown:** 1s
+
+*Turn your texture to an angry wolf! Sadly, doesn't work sometimes in Multiplayer...*
+
+***
+
+
