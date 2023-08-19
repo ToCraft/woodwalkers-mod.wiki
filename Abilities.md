@@ -84,6 +84,14 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ***
 
+### Sniffer
+
+**Cooldown:** 8min
+
+*Sniff until you find a torchflower seeds or a pitcher pod. You get a 50-50 chance for Success. Stand on a [supported block](https://minecraft.fandom.com/wiki/Sniffer#Behavior).*
+
+***
+
 ### Snow Golem
 
 **Cooldown:** 0.5s
