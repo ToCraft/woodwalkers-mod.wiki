@@ -34,6 +34,8 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 *Fire a [Dragon Fireball](https://minecraft.fandom.com/wiki/Ender_Dragon#Dragon_Fireball), which deals AOE damage.*
 
+Note: By default, it's not possible to unlock the Ender Dragon. This can be changed at [shapeblacklist in the config-file](https://github.com/ToCraft/woodwalkers-mod/wiki/Configuration#shapeblacklist).
+
 ***
 
 ### Enderman
@@ -121,6 +123,8 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 **Default Cooldown:** 10s
 
 *Fire a non-destructive Wither Skull that deals massive damage to foes.*
+
+Note: By default, it's not possible to unlock the Ender Dragon. This can be changed at [shapeblacklist in the config-file](https://github.com/ToCraft/woodwalkers-mod/wiki/Configuration#shapeblacklist).
 
 ***
 
