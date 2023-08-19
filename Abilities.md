@@ -120,5 +120,5 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 1s
 
-*Turn your texture to an angry wolf! Sadly, doesn't work sometimes in Multiplayer...*
+*Turn your texture to an angry wolf and back again!*
 
