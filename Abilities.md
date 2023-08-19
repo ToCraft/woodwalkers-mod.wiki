@@ -8,7 +8,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 1s
 
-*Shoots a baby fireball in the direction you are looking at. Cook those Cows with style!*
+*Shoots a [baby fireball](https://minecraft.fandom.com/wiki/Small_Fireball) in the direction you are looking at. Cook those Cows with style!*
 
 ***
 
@@ -16,7 +16,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 1s
 
-*Clear your effects like you drank a Milk Bucket!*
+*Clear your effects like you drank a [Milk Bucket](https://minecraft.fandom.com/wiki/Milk_Bucket#Usage)!*
 
 ***
 
@@ -32,7 +32,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 20s
 
-*Fire a Dragon Fireball, which deals AOE damage.*
+*Fire a [Dragon Fireball](https://minecraft.fandom.com/wiki/Ender_Dragon#Dragon_Fireball), which deals AOE damage.*
 
 ***
 
@@ -64,7 +64,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 5s
 
-*Shoots a Fire Charge in your facing direction that goes boom on impact. Perfect for annoying your friends running across bridges in The Nether.*
+*Shoots a [Fire Charge](https://minecraft.fandom.com/wiki/Fireball) in your facing direction that goes boom on impact. Perfect for annoying your friends running across bridges in The Nether.*
 
 ***
 
@@ -72,7 +72,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 1s
 
-*Spit on your foes!*
+*[Spit](https://minecraft.fandom.com/wiki/Llama?so=search#Llama_Spit) on your foes!*
 
 ***
 
@@ -88,7 +88,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 8min
 
-*Sniff until you find a torchflower seeds or a pitcher pod. You get a 50-50 chance for Success. Stand on a [supported block](https://minecraft.fandom.com/wiki/Sniffer#Behavior).*
+*Sniff until you find a [torchflower seeds](https://minecraft.fandom.com/wiki/Torchflower_Seeds) or a [pitcher pod](https://minecraft.fandom.com/wiki/Pitcher_Pod). You get a 50-50 chance for Success. Stand on a [supported block](https://minecraft.fandom.com/wiki/Sniffer#Behavior).*
 
 ***
 
@@ -96,7 +96,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 0.5s
 
-*Shoot a barrage of snowballs at your enemy!*
+*Shoot a barrage of [snowballs](https://minecraft.fandom.com/wiki/Snowball) at your enemy!*
 
 ***
 
@@ -112,7 +112,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 **Cooldown:** 10s
 
-*Throw a harmful potion at your foe! Possible potions are: **Potion of Harming**, **Potion of Poison**, **Potion of Slowness** & **Potion of Weakness***
+*Throw a harmful potion at your foe! Possible potions are: [Potion of Harming](https://minecraft.fandom.com/wiki/Potion#Potion_of_Harming), [Potion of Poison](https://minecraft.fandom.com/wiki/Potion#Potion_of_Poison), [Potion of Slowness](https://minecraft.fandom.com/wiki/Potion#Potion_of_Slowness) & [Potion of Weakness](https://minecraft.fandom.com/wiki/Potion#Potion_of_Weakness)*
 
 ***
 
