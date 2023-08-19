@@ -6,7 +6,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Blaze
 
-**Cooldown:** 1s
+**Default Cooldown:** 1s
 
 *Shoots a [baby fireball](https://minecraft.fandom.com/wiki/Small_Fireball) in the direction you are looking at. Cook those Cows with style!*
 
@@ -14,7 +14,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Cow
 
-**Cooldown:** 1s
+**Default Cooldown:** 1s
 
 *Clear your effects like you drank a [Milk Bucket](https://minecraft.fandom.com/wiki/Milk_Bucket#Usage)!*
 
@@ -22,7 +22,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Creeper
 
-**Cooldown:** 10s
+**Default Cooldown:** 10s
 
 *Summons an explosion around yourself... don't worry, it doesn't kill you, and blocks won't break. Just don't use it around pets.*
 
@@ -30,7 +30,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Ender Dragon
 
-**Cooldown:** 20s
+**Default Cooldown:** 20s
 
 *Fire a [Dragon Fireball](https://minecraft.fandom.com/wiki/Ender_Dragon#Dragon_Fireball), which deals AOE damage.*
 
@@ -38,7 +38,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Enderman
 
-**Cooldown:** 10s
+**Default Cooldown:** 10s
 
 *What did you think it would do? Click to teleport in the direction you're looking at.*
 
@@ -46,7 +46,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Endermite
 
-**Cooldown:** 1s
+**Default Cooldown:** 1s
 
 *Like the Enderman, but your teleported to a random position near you.*
 
@@ -54,7 +54,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Evoker
 
-**Cooldown:** 0.5s
+**Default Cooldown:** 0.5s
 
 *Simply summons armor-piercing fangs.*
 
@@ -62,7 +62,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Ghast
 
-**Cooldown:** 5s
+**Default Cooldown:** 5s
 
 *Shoots a [Fire Charge](https://minecraft.fandom.com/wiki/Fireball) in your facing direction that goes boom on impact. Perfect for annoying your friends running across bridges in The Nether.*
 
@@ -70,7 +70,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Llama
 
-**Cooldown:** 1s
+**Default Cooldown:** 1s
 
 *[Spit](https://minecraft.fandom.com/wiki/Llama?so=search#Llama_Spit) on your foes!*
 
@@ -78,7 +78,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Sheep
 
-**Cooldown:** 1s
+**Default Cooldown:** 1s
 
 *Ever wanted to eat some grass?*
 
@@ -86,7 +86,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Sniffer
 
-**Cooldown:** 8min
+**Default Cooldown:** 8min
 
 *Sniff until you find a [torchflower seeds](https://minecraft.fandom.com/wiki/Torchflower_Seeds) or a [pitcher pod](https://minecraft.fandom.com/wiki/Pitcher_Pod). You get a 50-50 chance for Success. Stand on a [supported block](https://minecraft.fandom.com/wiki/Sniffer#Behavior).*
 
@@ -94,7 +94,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Snow Golem
 
-**Cooldown:** 0.5s
+**Default Cooldown:** 0.5s
 
 *Shoot a barrage of [snowballs](https://minecraft.fandom.com/wiki/Snowball) at your enemy!*
 
@@ -102,7 +102,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Warden
 
-**Cooldown:** 10s
+**Default Cooldown:** 10s
 
 *Make a sonic boom!*
 
@@ -110,7 +110,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Witch
 
-**Cooldown:** 10s
+**Default Cooldown:** 10s
 
 *Throw a harmful potion at your foe! Possible potions are: [Potion of Harming](https://minecraft.fandom.com/wiki/Potion#Potion_of_Harming), [Potion of Poison](https://minecraft.fandom.com/wiki/Potion#Potion_of_Poison), [Potion of Slowness](https://minecraft.fandom.com/wiki/Potion#Potion_of_Slowness) & [Potion of Weakness](https://minecraft.fandom.com/wiki/Potion#Potion_of_Weakness)*
 
@@ -118,7 +118,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Wither
 
-**Cooldown:** 10s
+**Default Cooldown:** 10s
 
 *Fire a non-destructive Wither Skull that deals massive damage to foes.*
 
@@ -126,7 +126,7 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ### Wolf
 
-**Cooldown:** 1s
+**Default Cooldown:** 1s
 
 *Turn your texture to an angry wolf and back again!*
 
