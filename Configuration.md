@@ -261,3 +261,10 @@ This explains the config-file.
 ### abilityCooldownMap
 
 *Configure the Cooldown for the abilities of specified mobs. Take a look at [Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities)*
+
+***
+
+### shapeBlacklist
+
+*Blacklist Mobs, so they can't be unlocked as second shape.*
+
