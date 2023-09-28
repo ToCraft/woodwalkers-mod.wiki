@@ -12,6 +12,10 @@ For a full list of abilities, visit [Abilities in the wiki](https://github.com/T
 ### Configuring Woodwalkers
 Visit the config file at `/config/walkers.json5` to control all elements of the mod.
 
+### How to write addons for this mod
+My maven is here: [tocraftMavenReleases](https://tocraft.ddns.net/maven/#/releases), integrate this mod, by using:
+`modApi "dev.tocraft:walkers:MCVERSION-MODLOADER-VERSION"`
+
 ### Credits
 General: `Draylar, x64architecture, Pyrofab, AllanChain, James103, lawleagle`
 
