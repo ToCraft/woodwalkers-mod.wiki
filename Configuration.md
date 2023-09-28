@@ -244,3 +244,6 @@ This explains the config-file.
 
 *Blacklist Mobs, so they can't be unlocked as second shape.*
 
+### playerUUIDBlacklist
+
+*Blacklist Players with their UUIDs, so they can't unlock shapes.*
