@@ -230,7 +230,7 @@ This explains the config-file.
 
 **Default:** false
 
-*If true, Devs will have a third shape, if false, devs will only have two variants of their second shape.*
+*If true, Devs and OPs will have a third shape, if false, devs will only have two variants of their second shape.*
 
 ***
 
