@@ -210,14 +210,6 @@ This explains the config-file.
 
 ***
 
-### enableUnlockSystem
-
-**Default:** true
-
-*If true, players must unlock shapes first. If false, there will be a menu.*
-
-***
-
 ### unlockOveridesCurrentShape
 
 **Default:** true

@@ -2,9 +2,3 @@ Search for your favourite mob in your world/on your server. Once you found it, p
 In case you want to change it again, change the config "unlockOveridesCurrentShape" to true, so you'll be able to override it at any time.
 
 You can switch your shape by pressing the TRANSFORM_KEY (by default 'G'). Choose carefully! This choice is forever! Once chosen, you can't change it again! (But still, there's an OP-command and a config-option to reset your second shape after death...) 
-
-### Using the old menu
-
-Disable "enableUnlockSystem" in the config.
-
-Open the menu to select your second shape by pressing the MENU_KEY (by default ' ^ ').
