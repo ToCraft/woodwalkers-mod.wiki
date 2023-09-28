@@ -2,22 +2,6 @@ This explains the config-file.
 
 ***
 
-### overlayShapesUnlocks
-
-**Default:** true
-
-*Whether an overlay message appears above the hotbar when a new walkers is unlocked.*
-
-***
-
-### overlay2ndShapesRevokes
-
-**Default:** true
-
-*Whether an overlay message appears above the hotbar when a new walkers is revoked.*
-
-***
-
 ### revoke2ndShapeOnDeath
 
 **Default:** false
