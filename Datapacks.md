@@ -1,0 +1,81 @@
+Here is a list of files which are editable by datapacks.
+
+***
+
+### blacklisted
+
+`data/walkers/tags/entity_types/blacklisted.json`
+
+*Blacklist mobs, so players can't unlock them.*
+
+***
+
+### burns_in_daylight
+
+`data/walkers/tags/entity_types/burns_in_daylight.json`
+
+***
+
+### cant_swim
+
+`data/walkers/tags/entity_types/cant_swim.json`
+
+***
+
+### flying
+
+`data/walkers/tags/entity_types/flying.json`
+
+***
+
+### fox_prey
+
+`data/walkers/tags/entity_types/fox_prey.json`
+
+
+*If the player is shaped as a fox_prey, fox will hunt him.*
+
+***
+
+### hurt_by_high_temperature
+
+`data/walkers/tags/entity_types/hurt_by_high_temperature.json`
+
+***
+
+### lava_walking
+
+`data/walkers/tags/entity_types/lava_walking.json`
+
+***
+
+### piglin_friendly
+
+`data/walkers/tags/entity_types/piglin_friendly.json`
+
+***
+
+### ravader_riding
+
+`data/walkers/tags/entity_types/ravader_riding.json`
+
+***
+
+### slow_falling
+
+`data/walkers/tags/entity_types/slow_falling.json`
+
+***
+
+### undrownable
+
+`data/walkers/tags/entity_types/undrownable.json`
+
+***
+
+### wolf_prey
+
+`data/walkers/tags/entity_types/wolf_prey.json`
+
+
+*Similar to fox_prey but with wolves.*
