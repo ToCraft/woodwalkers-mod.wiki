@@ -33,7 +33,7 @@ Here is a list of files which are editable by datapacks.
 `data/walkers/tags/entity_types/fox_prey.json`
 
 
-*If the player is shaped as a fox_prey, fox will hunt him.*
+*If the player is shaped as a fox_prey, foxes will hunt him.*
 
 ***
 

@@ -16,7 +16,7 @@ Here is every command of this mod explained.
 `/walkers change2ndShape <player> shape <nbt>`
 
 
-*Changes the second shape of the secified player, with nbt if needed. For NBT, take a look at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at the [Minecraft-Wiki](https://minecraft.fandom.com) for specifing the tags.*
+*Changes the second shape of the specified player, with nbt if needed. For NBT, take a look at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at the [Minecraft-Wiki](https://minecraft.fandom.com) for specifing the tags.*
 
 ***
 
@@ -25,7 +25,7 @@ Here is every command of this mod explained.
 `/walkers switchShape <player> <shape> <nbt>`
 
 
-*Changes the current shape of the secified player, with nbt if needed. For NBT, take a look at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at the [Minecraft-Wiki](https://minecraft.fandom.com) for specifing the tags.*
+*Changes the current shape of the specified player, with nbt if needed. For NBT, take a look at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at the [Minecraft-Wiki](https://minecraft.fandom.com) for specifing the tags.*
 
 ***
 

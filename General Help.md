@@ -10,7 +10,7 @@ A cooldown indicator will appear in the bottom-right of the screen to show you w
 For a full list of abilities, visit [Abilities in the wiki](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities).
 
 ### Configuring Woodwalkers
-Visit the config file at `/config/walkers.json5` to control all elements of the mod.
+Visit the config file at `/config/walkers.json` to control all elements of the mod.
 
 ### How to write addons for this mod
 My maven is here: [tocraftMavenReleases](https://tocraft.ddns.net/maven/#/releases), integrate this mod, by using:
@@ -19,4 +19,4 @@ My maven is here: [tocraftMavenReleases](https://tocraft.ddns.net/maven/#/releas
 ### Credits
 General: `Draylar, x64architecture, Pyrofab, AllanChain, James103, lawleagle`
 
-Translators: Right now just me (`To_Craft`), but YOU are welcome the help! There's even a custom texture for devs o.O"
+Translators: Right now just me (`To_Craft`), but YOU are welcome the help! There's even a custom texture for devs and translators o.O"
