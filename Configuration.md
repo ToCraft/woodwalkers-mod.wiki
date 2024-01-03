@@ -1,4 +1,4 @@
-This explains the config-file.
+This explains the config-file, saved under `config/walkers.json`.
 
 ***
 
