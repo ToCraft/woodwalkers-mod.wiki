@@ -1,4 +1,4 @@
-Here is a list of files which are editable by datapacks.
+Here is a list of files which are editable by [Datapacks](https://minecraft.fandom.com/wiki/Data_pack).
 
 ***
 
