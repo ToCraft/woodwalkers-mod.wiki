@@ -49,12 +49,6 @@ Here is a list of files which are editable by [Datapacks](https://minecraft.fand
 
 ***
 
-### piglin_friendly
-
-`data/walkers/tags/entity_types/piglin_friendly.json`
-
-***
-
 ### ravader_riding
 
 `data/walkers/tags/entity_types/ravader_riding.json`
