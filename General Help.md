@@ -17,6 +17,6 @@ My maven is here: [tocraftMavenReleases](https://tocraft.ddns.net/maven/#/releas
 `modApi "dev.tocraft:walkers:MCVERSION-MODLOADER-VERSION"`
 
 ### Credits
-General: `Draylar, x64architecture, Pyrofab, AllanChain, James103, lawleagle`
+General: `To_Craft, Chronos_Sacaria, Draylar, x64architecture, Pyrofab, AllanChain, James103, lawleagle`
 
 Translators: Right now just me (`To_Craft`), but YOU are welcome the help! There's even a custom texture for devs and translators o.O"
