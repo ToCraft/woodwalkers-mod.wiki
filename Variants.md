@@ -47,4 +47,17 @@ Bellow are the variant names, if they exist.
 
 ### Tropical Fish
 
-*Every Vanilla Variant works. Not sure about modded ones, see top for more details.*
+*Only diffrent forms work. **Color variants don't work, since they're basically endless.***
+
+***
+
+### Villager
+
+*Every biome variant should work.*
+
+***
+
+### Zombified Villager
+
+*Every biome variant should work.*
+
