@@ -2,6 +2,12 @@ All officially compatible mods are listed below and how widely they are supporte
 
 ***
 
+### Alex's Mobs
+
+*Flying creatures are added.*
+
+***
+
 ### Amethyst Imbuement
 
 ***
