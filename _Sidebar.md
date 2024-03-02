@@ -1,13 +1,29 @@
-## Download
+# General
 
-[CurseForge](https://curseforge.com/minecraft/mc-mods/woodwalkers)
+[Home](https://github.com/ToCraft/woodwalkers-mod/wiki/Home)
 
-[Modrinth](https://modrinth.com/mod/woodwalkers)
+[Getting Started](https://github.com/ToCraft/woodwalkers-mod/wiki/Getting-Started)
+
+[General Help](https://github.com/ToCraft/woodwalkers-mod/wiki/General%20Help)
+
+[Mod Compatibility List](https://github.com/ToCraft/woodwalkers-mod/wiki/Mod-Compatibility-List)
 
 ---
 
-**Woodwalkers Requires Architectury API & CraftedCore**
+## Mob Related
 
-[Architectury API (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
+[Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities)
 
-[CraftedCore API (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/crafted-core)
+[Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants)
+
+## Admin / Operators
+
+[Commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands)
+
+[Configuration](https://github.com/ToCraft/woodwalkers-mod/wiki/Configuration)
+
+---
+
+## Datapack Guides
+
+[EntityTags](https://github.com/ToCraft/woodwalkers-mod/wiki/EntityTags)
