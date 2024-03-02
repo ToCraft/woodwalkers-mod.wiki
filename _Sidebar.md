@@ -6,8 +6,8 @@
 
 ---
 
-**Woodwalkers Requires Architectury API**
+**Woodwalkers Requires Architectury API & CraftedCore**
 
 [Architectury API (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
 
-[Architectury API (Modrinth)](https://modrinth.com/mod/architectury-api)
+[CraftedCore API (CurseForge)](https://www.curseforge.com/minecraft/mc-mods/crafted-core)
