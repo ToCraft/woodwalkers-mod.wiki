@@ -27,13 +27,55 @@ Bellow are the variant names, if they exist.
 
 ***
 
+### Goat
+
+*Screaming and normal.*
+
+***
+
+### Horse
+
+*Just colors for now (no Markings).*
+
+***
+
+### Llama
+
+*Every Vanilla Variant works (in this case, colors). Not sure about modded ones, see top for more details.*
+
+***
+
+### Magma Cube
+
+*Every Vanilla Variant works (in this case, sizes). Not sure about modded ones, see top for more details.*
+
+***
+
+### Panda
+
+*Every Vanilla Variant works (in this case, colors). Not sure about modded ones, see top for more details.*
+
+***
+
 ### Parrot
 
 *0 - Red Blue, 1- Blue, 2 - Green, 3 - Yellow Blue, 4 - Gray*
 
 ***
 
+### Rabbit
+
+*Every Vanilla Variant works (in this case, colors). Not sure about modded ones, see top for more details.*
+
+***
+
 ### Sheep
+
+*Every Vanilla Variant works (in this case, colors). Not sure about modded ones, see top for more details.*
+
+***
+
+### Shulker
 
 *Every Vanilla Variant works (in this case, colors). Not sure about modded ones, see top for more details.*
 
@@ -47,7 +89,7 @@ Bellow are the variant names, if they exist.
 
 ### Tropical Fish
 
-*Only diffrent forms work. **Color variants don't work, since they're basically endless.***
+*Only different forms work. **Color variants don't work, since they're basically endless.***
 
 ***
 
