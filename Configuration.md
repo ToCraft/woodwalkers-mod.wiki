@@ -6,7 +6,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*Whether a player's equipped walkers is revoked on death.*
+*Whether a player's equipped shape is revoked on death.*
 
 ***
 
@@ -38,7 +38,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*Whether a hostile mob will stop targeting you after switching to a hostile mob walkers.*
+*Whether a hostile mob will stop targeting you after switching to a hostile mob shape.*
 
 ***
 
@@ -46,15 +46,15 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*Whether Wolves will attack Players with an walkers that the Wolf would normally hunt (Sheep, Fox, Skeleton).*
+*Whether Wolves will attack Players with a shape that the Wolf would normally hunt (Sheep, Fox, Skeleton).*
 
 ***
 
-### ownedwolvesAttack2ndShapedPrey
+### ownedWolvesAttack2ndShapedPrey
 
 **Default:** false
 
-*Whether owned Wolves will attack Players with an walkers that the Wolf would normally hunt (Sheep, Fox, Skeleton).*
+*Whether owned Wolves will attack Players with a shape that the Wolf would normally hunt (Sheep, Fox, Skeleton).*
 
 ***
 
@@ -70,7 +70,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*Whether Foxes will attack Players with an walkers that the Fox would normally hunt (Fish, Chicken).*
+*Whether Foxes will attack Players with a shape that the Fox would normally hunt (Fish, Chicken).*
 
 ***
 
@@ -78,7 +78,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*Whether Walkers sounds take priority over Player Sounds (eg. Blaze hurt sound when hit).*
+*Whether shape sounds take priority over Player Sounds (e.g. Blaze hurt sound when hit).*
 
 ***
 
@@ -86,7 +86,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*Whether disguised players should randomly emit the ambient sound of their Walkers.*
+*Whether disguised players should randomly emit the ambient sound of their shape.*
 
 ***
 
@@ -118,7 +118,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** []
 
-*A list of Advancements required before the player can fly using an Walkers.*
+*A list of Advancements required before the player can fly using a shape.*
 
 ***
 
@@ -156,7 +156,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ### maxAttackDamage
 
-**Default:** 40
+**Default:** 4.0
 
 *The maximum value of scaling attack damage. Useful for not giving players 300 ATK when they turn into a boss.*
 
@@ -164,7 +164,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ### endermanAbilityTeleportDistance
 
-**Default:** 12
+**Default:** 32
 
 *In blocks, how far can the Enderman ability teleport?*
 
@@ -174,7 +174,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*Should player nametags render above players disguised with an walkers? Note that the server is the authority for this config option.*
+*Should player nametags render above players disguised with a shape? Note that the server is the authority for this config option.*
 
 ***
 
@@ -182,7 +182,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*If true, /walkers commands will send feedback in the action bar.*
+*If true, `/walkers` commands will send feedback.*
 
 ***
 
@@ -198,7 +198,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*If true, players with the Warden Walkers will have a shorter view range with the darkness effect.*
+*If true, players with the Warden shape will have a shorter view range with the darkness effect.*
 
 ***
 
@@ -206,13 +206,13 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*If true, players with the Warden Walkers will blind other nearby players.*
+*If true, players with the Warden shape will blind other nearby players.*
 
 ***
 
-### unlockOveridesCurrentShape
+### unlockOverridesCurrentShape
 
-**Default:** true
+**Default:** false
 
 *If true, unlocking a shape will ignore current second shapes.*
 
@@ -220,17 +220,17 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ### unlockTimer
 
-**Default:** 100.0
+**Default:** 60.0
 
-*Requieres enableUnlockSystem to be true- timer in ticks how long the unlock key shall be pressed.*
+*Requires enableUnlockSystem to be true - timer in ticks how long the unlock key shall be pressed.*
 
 ***
 
-### devShapeIsThirdShape
+### specialShapeIsThirdShape
 
 **Default:** false
 
-*If true, Devs and OPs will have a third shape, if false, devs will only have two variants of their second shape.*
+*If true, Devs and Patreons will have a third shape, if false, devs will only have two variants of their second shape.*
 
 ***
 
@@ -240,6 +240,20 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
+### abilityBlacklist
+
+*Blacklist entity types (e.g. `minecraft:blaze`) to disable abilities for the specified mob.*
+
+***
+
 ### playerUUIDBlacklist
 
-*Blacklist Players with their UUIDs, so they can't unlock shapes.*
+*Blacklist Players with their UUIDs, so they can't unlock shapes. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#blacklistwhitelist-commands).*
+
+***
+
+### playerBlacklistIsWhitelist
+
+**Default:** false
+
+*True - the blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#blacklistwhitelist-commands).*
