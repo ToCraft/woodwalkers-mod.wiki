@@ -4,7 +4,10 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ***
 
-### Blaze
+## Generic Abilities
+
+### BlazeAbility
+#### Default for: Blaze
 
 **Default Cooldown:** 1s
 
@@ -12,7 +15,8 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ***
 
-### Chicken
+### ChickenAbility
+#### Default for: Chicken
 
 **Default Cooldown:** 60s
 
@@ -20,7 +24,8 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ***
 
-### Cow
+### CowAbility
+#### Default for: Cow
 
 **Default Cooldown:** 1s
 
@@ -28,7 +33,8 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ***
 
-### Creeper
+### CreeperAbility
+#### Default for: Creeper
 
 **Default Cooldown:** 10s
 
@@ -36,7 +42,8 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ***
 
-### Ender Dragon
+### EnderDragonAbility
+#### Default for: Ender Dragon
 
 **Default Cooldown:** 20s
 
@@ -46,7 +53,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Enderman
+### EndermanAbility
+#### Default for: Enderman
 
 **Default Cooldown:** 10s
 
@@ -54,7 +62,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Endermite
+### EndermiteAbility
+#### Default for: Endermite
 
 **Default Cooldown:** 1s
 
@@ -62,7 +71,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Evoker
+### EvokerAbility
+#### Default for: Evoker
 
 **Default Cooldown:** 0.5s
 
@@ -70,7 +80,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Ghast
+### GhastAbility
+#### Default for: Ghast
 
 **Default Cooldown:** 5s
 
@@ -78,7 +89,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Horse (and similar)
+### HorseAbility
+#### Default for: Horse (and similar)
 
 **Default Cooldown:** 2s
 
@@ -86,7 +98,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Llama
+### LlamaAbility
+#### Default for: Llama
 
 **Default Cooldown:** 1s
 
@@ -94,7 +107,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Mushroom Cow
+### MushroomCowAbility
+#### Default for: Mushroom Cow
 
 **Default Cooldown:** 15s
 
@@ -102,7 +116,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Pufferfish
+### PufferfishAbility
+#### Default for: Pufferfish
 
 **Default Cooldown:** 1s
 
@@ -110,15 +125,17 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Sheep
+### SheepAbility
+#### Default for: Sheep
 
 **Default Cooldown:** 1s
 
-*Ever wanted to eat some grass? You can drop your wool with shears in your main hand, too.*
+*You can drop your wool with shears in your main hand, or use the [GrassEaterAbility](#GrassEaterAbility).*
 
 ***
 
-### Shulker
+### ShulkerAbility
+#### Default for: Shulker
 
 **Default Cooldown:** 4s
 
@@ -126,7 +143,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Sniffer
+### SnifferAbility
+#### Default for: Sniffer
 
 **Default Cooldown:** 8min
 
@@ -134,7 +152,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Snow Golem
+### SnowGolemAbility
+#### Default for: Snow Golem
 
 **Default Cooldown:** 0.5s
 
@@ -142,7 +161,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Warden
+### WardenAbility
+#### Default for: Warden
 
 **Default Cooldown:** 10s
 
@@ -150,7 +170,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Witch
+### WitchAbility
+#### Default for: Witch
 
 **Default Cooldown:** 10s
 
@@ -158,7 +179,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Wither
+### WitherAbility
+#### Default for: Wither
 
 **Default Cooldown:** 10s
 
@@ -168,9 +190,21 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### Neutral Mobs (e.g. Bee, Wolf)
+## Specific Abilities
+
+### AngerAbility
+#### Default for: Neutral Mobs (e.g. Bee, Wolf)
 
 **Default Cooldown:** 1s
 
 *Turn your texture to  angry and back again!*
+
+***
+
+### GrassEaterAbility
+#### Default for: None
+
+**Default Cooldown:** 1s
+
+*You can eat the grass block below you while looking at it.*
 

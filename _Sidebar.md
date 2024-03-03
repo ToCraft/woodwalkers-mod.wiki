@@ -27,3 +27,6 @@
 ## Datapack Guides
 
 [EntityTags](https://github.com/ToCraft/woodwalkers-mod/wiki/EntityTags)
+
+[Register Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Abilities)
+
