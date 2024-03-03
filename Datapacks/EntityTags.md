@@ -1,4 +1,4 @@
-Here is a list of files which are editable by [Datapacks](https://minecraft.fandom.com/wiki/Data_pack).
+Here is a list of [EntityTags](https://minecraft.wiki/w/Tag#Entity_type_tags) which are editable by [Datapacks](https://minecraft.fandom.com/wiki/Data_pack).
 
 ***
 
@@ -73,3 +73,12 @@ Here is a list of files which are editable by [Datapacks](https://minecraft.fand
 
 
 *Similar to fox_prey but with wolves.*
+
+***
+
+### fall_through_blocks
+
+`data/walkers/tags/entity_types/fall_through_blocks.json`
+
+*Allows to fly/fall through blocks (like vexes, similar to spectator mode).*
+
