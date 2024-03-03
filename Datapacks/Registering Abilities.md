@@ -1,5 +1,3 @@
-# Registering Abilities
-
 Alright, so here is your default path for the abilities:
 
 `data\<your_namespace>\walkers\abilities`

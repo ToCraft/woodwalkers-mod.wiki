@@ -1,0 +1,243 @@
+Alright, so here is your default path for the variants:
+
+`data\<your_namespace>\walkers\variants`
+
+In this folder, you can create a JSON-file. I recommend naming it like `minecraft_wolf.json` if you're registering Variants for the `minecraft:wolf`.
+
+***
+
+Here's an example for a Variant, which is based on another mob (e.g. you have a subclass of the sheep and want to apply sheep variants to it, too).
+
+```JSON
+{
+  "entity_type": "modid:wolf",
+  "parent": "minecraft:wolf"
+}
+```
+
+***
+
+There are also ways to add it via classes, though it's not recommended:
+
+```JSON
+{
+  "entity_type": "modid:llama",
+  "type_provider_class": "tocraft.walkers.impl.variant.LlamaTypeProvider"
+}
+```
+
+A list of possible TypeProvider-Classes for 1.20.2 can be found in the [source code](https://github.com/ToCraft/woodwalkers-mod/tree/1.20.2/common/src/main/java/tocraft/walkers/impl/variant).
+
+***
+
+Now, let's get to registering *custom* Variants.
+
+## General File Structure
+
+```JSON
+{
+  "entity_type": "minecraft:sheep",
+  "type_provider": {
+    "fallback": 0,
+    "range": 15,
+    "nbt": [
+      {
+        "nbt_type": "INTEGER",
+        "nbt_field": "Color",
+        "is_mutable": false,
+        "parameters": {
+          "0": "5"
+        }
+      }
+    ],
+    "names": {
+      "0": "<some lang key for that variant, like 'White %s'.>"
+    }
+  }
+}
+```
+
+
+- `entity_type` is the mob you want to register the Variants for.
+- `fallback` isn't required and essential is only needed for `INTEGER` values which should start with zero.
+- `range` this is essentially the range of possible variants. Note that 0 is a variant and therefore counted. (e.g. there are 16 colors for sheep, therefore the range is 15)
+- `nbt` the NBT Tags you want to modify (Yes, you can modify multiple at once, see below for more details).
+  - `nbt_type` specifies, what type of NBT Tag you want to modify.
+      - Possible entries are `BOOLEAN`, `INTEGER` and `STRING`.
+      - `BOOLEAN` doesn't require any extra arguments.
+      - `INTEGER` requires that `range` is specified.
+      - `STRING` requires god-damn much stuff.
+  - `nbt_field` specifies the NBT Field, in this example `Pumpkin` since `/summon minecraft:snow_golem ~ ~ ~ {Pumpkin:true}` spawns a Snow Golem with a pumpkin and `/summon minecraft:snow_golem ~ ~ ~ {Pumpkin:false}` spawns one without one, therefore the `nbt_field` must be set to `Pumpkin`.
+  - `is_mutable` this is only required for String Tags and a bit unstable.
+  - `parameters` this is only required if the variant id shouldn't match the Tag Value (for Integer Tags) or for Strings to specify, what Variant id equals what String value (see below).
+- `names` take a look at [Custom Names for Variants](#Custom-Names-for-Variants)
+
+### Boolean NBT Tags
+
+Since it's getting more complicated for now, we'll take a look at a simple example:
+
+```JSON
+{
+  "entity_type": "minecraft:snow_golem",
+  "type_provider": {
+    "nbt": [
+      {
+        "nbt_type": "BOOLEAN",
+        "nbt_field": "Pumpkin"
+      }
+    ]
+  }
+}
+```
+
+This essentially registers two Snow Golem Variants-one with and one without the Pumpkin.
+True is a variant id of `1` and False a variant id of `0`.
+
+### Integer NBT Tags
+
+This is still simple since most things are automatically detected.
+
+```JSON
+{
+  "entity_type": "minecraft:sheep",
+  "type_provider": {
+    "range": 16,
+    "nbt": [
+      {
+        "nbt_type": "INTEGER",
+        "nbt_field": "Color"
+      }
+    ]
+  }
+}
+```
+
+You need to specify `range` so you have a range of possible Integer values for your NBT Tag.
+
+### String NBT Tags
+
+Now it's getting a bit more advanced.
+
+```JSON
+{
+  "entity_type": "minecraft:sheep",
+  "type_provider": {
+    "range": 1,
+    "nbt": [
+      {
+        "nbt_type": "STRING",
+        "nbt_field": "CustomName",
+        "is_mutable": true,
+        "parameters": {
+          "1": "\"jeb_\""
+        }
+      }
+    ]
+  }
+}
+```
+
+Now, we'll have take a look at the keys again.
+
+- `range` is required in this example, because we only specified one parameter. If no `range` is specified, it will default to the `parameters` list.
+- `is_mutable` this means, the specified String Tag is a mutable component. Normally, this is only required for `CustomName`.
+- `parameters` is a list of possible String Entries per Variant id. In this example, a sheep with the variant id `1` will have a `CustomName` of `\"jeb_\"`. If not specified, the String Tag will be empty for that variant id. So, in this example, a sheep with the variant id `0` won't have a `CustomName` at all.
+
+***
+
+## Variants with multiple NBT Tags
+
+If you've understood the above code, you'll find your way around this, too.
+
+```JSON
+{
+  "entity_type": "minecraft:sheep",
+  "type_provider": {
+    "range": 16,
+    "nbt": [
+      {
+        "nbt_type": "string",
+        "nbt_field": "CustomName",
+        "is_mutable": true,
+        "parameters": {
+          "16": "\"jeb_\""
+        }
+      },
+      {
+        "nbt_type": "int",
+        "nbt_field": "Color"
+      }
+    ]
+  }
+}
+```
+
+You'll notice that more than one `nbt` is specified. In this example, a sheep with the variant id `0` will have an empty `CustomName` since no `parameters` entry is specified and a color of `0`.
+If the variant id equals `16` the sheep will have the `CustomName` `"\jeb_\"` because it's specified in the respective `parameters` list and a `Color` of 16. You won't notice the Color of `16` though, since there isn't a color with that id.
+
+Note that the order is important in this example since it's the priority at the same time. That's since while unlocking (even with commands) the game will first check the first NBT Entry, then the second and so on.
+Therefore, if your Variant id is `16` and you first specified the `Color` and then the `CustomName` (see below), the game will notice that the color is zero (because "jeb_"-Sheep have a white color which just isn't shown) and therefore set the variant id to zero no matter what the `CustomName` is set to.
+This will effectively ignore the second NBT Entry.
+
+<details>
+    <summary>Wrong Example <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_type": "minecraft:sheep",
+  "type_provider": {
+    "range": 16,
+    "nbt": [
+      {
+        "nbt_type": "int",
+        "nbt_field": "Color"
+      },
+      {
+        "nbt_type": "string",
+        "nbt_field": "CustomName",
+        "is_mutable": true,
+        "parameters": {
+          "16": "\"jeb_\""
+        }
+      }
+    ]
+  }
+}
+```
+lol
+</details>
+
+***
+
+## Custom Names for Variants
+
+If you like to specify a name for your Variant you can do so with the following:
+
+```JSON
+{
+  "entity_type": "minecraft:snow_golem",
+  "type_provider": {
+    "nbt": [
+      {
+        "nbt_type": "BOOLEAN",
+        "nbt_field": "Pumpkin"
+      }
+    ],
+    "names": {
+      "0": "walkers.variants.minecraft.snow_golem.0"
+    }
+  }
+}
+```
+
+In this example, we'll continue the example from the [Boolean NBT Tags](#Boolean-NBT-Tags)
+You'll notice the `names` key. In it a language key for the variant id `0` is specified. Any variant id not specified will defer to the default entity name, in this example "Snow Golem".
+You can name the language keys whatever you want, though I recommend the layout `walkers.variants.<namespace>.<mob>.<id>`.
+
+Once you specified them, you also need to add them to a language file.
+For example I added this entry to the `en_us.json`:
+```JSON
+"walkers.variants.minecraft.snow_golem.0": "Headless %s"
+```
+
+`%s` means, this will be replaced by the default name. In this example, you'll see an output of "Headless Snow Golem".
