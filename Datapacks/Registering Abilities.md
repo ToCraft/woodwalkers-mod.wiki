@@ -16,7 +16,7 @@ This registers the `CreeperAbility` for the `minecraft:wolf`.
 Note that, if you installed an addon for Walkers which adds new Abilities, you need to specify their class path, e.g.
 `tocraft.walkers.ability.impl.CreeperAbility`. By default, it automatically adds `tocraft.walkers.ability.impl.` if you didn't specify the package.
 
-Now, to avoid this getting to complicated, you can take a look at the [Abilities Wiki-Entry](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities).
+Now, to avoid this getting too complicated, you can take a look at the [Abilities Wiki-Entry](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities).
 
 Please be aware that *Specific Abilities* already work for most mobs they can be applied to, therefore please be cautious when registering these.
 Moreover, *Generic Abilities* also apply to subclasses of the specified default mobs, too.
