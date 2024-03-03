@@ -13,8 +13,8 @@ For a full list of abilities, visit [Abilities in the wiki](https://github.com/T
 Visit the config file at `/config/walkers.json` to control all elements of the mod.
 
 ### How to write addons for this mod
-My maven is here: [tocraftMavenReleases](https://tocraft.ddns.net/maven/#/releases), integrate this mod, by using:
-`modApi "dev.tocraft:walkers:MCVERSION-MODLOADER-VERSION"`
+My maven is here: [tocraftMavenReleases](https://maven.tocraft.dev/#/releases), integrate this mod, by using:
+`modApi "dev.tocraft:walkers-${modloader}:${mc_version}-${mod_version}"`
 
 ### Credits
 General: `To_Craft, Chronos_Sacaria, Draylar, x64architecture, Pyrofab, AllanChain, James103, lawleagle`
