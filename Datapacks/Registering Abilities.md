@@ -8,9 +8,12 @@ Now, sadly you can't create a new ability just yet, but you can register an exis
 ```JSON
 {
   "entity_type": "minecraft:wolf",
+  "required_mod": "some_modid",
   "ability_class": "CreeperAbility"
 }
 ```
+
+`required_mod` is optional and only required to suppress warnings, that the entity type wasn't found. **NOT YET IN THE OFFICIAL VERSION**
 
 This registers the `CreeperAbility` for the `minecraft:wolf`.
 Note that, if you installed an addon for Walkers which adds new Abilities, you need to specify their class path, e.g.

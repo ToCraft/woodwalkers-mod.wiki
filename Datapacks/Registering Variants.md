@@ -37,6 +37,7 @@ Now, let's get to registering *custom* Variants.
 ```JSON
 {
   "entity_type": "minecraft:sheep",
+  "required_mod": "some_modid",
   "type_provider": {
     "fallback": 0,
     "range": 15,
@@ -59,6 +60,7 @@ Now, let's get to registering *custom* Variants.
 
 
 - `entity_type` is the mob you want to register the Variants for.
+- `required_mod` is optional and only required if adding support for mods like [MoreMobVariants](https://github.com/nyuppo/MobVariants). **NOT YET IN THE OFFICIAL VERSION**
 - `fallback` isn't required and is only needed for `INTEGER` values which should start with zero.
 - `range` this is essentially the range of possible variants. Note that 0 is a variant and therefore counted. (e.g. there are 16 colors for sheep, therefore the range is 15)
 - `nbt` the NBT Tags you want to modify (Yes, you can modify multiple at once, see below for more details).
@@ -236,7 +238,9 @@ You can name the language keys whatever you want, though I recommend the layout 
 Once you specified them, you also need to add them to a language file.
 For example I added this entry to the `en_us.json`:
 ```JSON
-"walkers.variants.minecraft.snow_golem.0": "Headless %s"
+{
+  "walkers.variants.minecraft.snow_golem.0": "Headless %s"
+}
 ```
 
 `%s` means, this will be replaced by the default name. In this example, you'll see an output of "Headless Snow Golem".
