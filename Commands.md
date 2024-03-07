@@ -41,7 +41,7 @@ Here is every command of this mod explained.
 
 `/walkers playerBlacklist isWhitelist [config_value]`
 
-*Prints the current config value or overwrites it. This effectively converts to blacklist  to a whitelist or the other way around.*
+*Prints the current config value or overwrites it. This effectively converts the blacklist  to a whitelist or the other way around.*
 
 ***
 

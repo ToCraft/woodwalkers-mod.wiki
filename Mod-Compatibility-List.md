@@ -32,6 +32,12 @@ All officially compatible mods are listed below and how widely they are supporte
 
 ***
 
+### Dragon Mounts: Legacy
+
+*Dragons are blacklisted to prevent crashes*
+
+***
+
 ### Enderman Overhaul
 
 ***
