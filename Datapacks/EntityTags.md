@@ -1,3 +1,6 @@
+<strong>Note: This will be reworked and replaced with an improved mechanic in a future update.</strong>
+***
+
 Here is a list of [EntityTags](https://minecraft.wiki/w/Tag#Entity_type_tags) which are editable by [Datapacks](https://minecraft.fandom.com/wiki/Data_pack).
 
 ***

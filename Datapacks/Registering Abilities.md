@@ -1,3 +1,6 @@
+<strong>Note: This will be reworked and replaced with an improved mechanic in a future update.</strong>
+***
+
 Alright, so here is your default path for the abilities:
 
 `data\<your_namespace>\walkers\abilities`
@@ -13,7 +16,7 @@ Now, sadly you can't create a new ability just yet, but you can register an exis
 }
 ```
 
-`required_mod` is optional and only required to suppress warnings, that the entity type wasn't found. **NOT YET IN THE OFFICIAL VERSION**
+`required_mod` is optional and only required to suppress warnings, that the entity type wasn't found.
 
 This registers the `CreeperAbility` for the `minecraft:wolf`.
 Note that, if you installed an addon for Walkers which adds new Abilities, you need to specify their class path, e.g.

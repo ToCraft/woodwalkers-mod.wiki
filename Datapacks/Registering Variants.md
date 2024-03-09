@@ -60,7 +60,7 @@ Now, let's get to registering *custom* Variants.
 
 
 - `entity_type` is the mob you want to register the Variants for.
-- `required_mod` is optional and only required if adding support for mods like [MoreMobVariants](https://github.com/nyuppo/MobVariants). **NOT YET IN THE OFFICIAL VERSION**
+- `required_mod` is optional and only required if adding support for mods like [MoreMobVariants](https://github.com/nyuppo/MobVariants).
 - `fallback` isn't required and is only needed for `INTEGER` values which should start with zero.
 - `range` this is essentially the range of possible variants. Note that 0 is a variant and therefore counted. (e.g. there are 16 colors for sheep, therefore the range is 15)
 - `nbt` the NBT Tags you want to modify (Yes, you can modify multiple at once, see below for more details).
