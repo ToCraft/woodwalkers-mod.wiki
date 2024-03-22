@@ -230,8 +230,8 @@ Probably the most used skill. This applies a mob effect on the player or nearby 
 - `mob_effect`: required. The mob effect the player should receive. Must contain `id` (ResourceLocation), `duration` (Integer), `amplifier` (Integer). Can contain `ambient` (Boolean), `show_particles` (Boolean), `show_icon` (Boolean), `hidden_effect` (A whole new MobEffectInstance like this one)
 - `show_in_inventory`: optional, default: true. If false and `apply_to_self` is true, the effect won't be visible to the player.
 - `apply_to_self`: optional, default: true. If true, the effect will be applied to the player.
-- `apply_to_nearby`: optional, default: -1. Requires `apply_to_nearby` to be true. Should nearby entities get it? negative - no, 0 - player only, 1 - mobs only, 2 - players and mobs
-- `max_distance_for_entities`: optional, default: -1. The maximal distance for the effect to apply on nearby entites.
+- `apply_to_nearby`: optional, default: -1. Should nearby entities get it? negative - no, 0 - player only, 1 - mobs only, 2 - players and mobs
+- `max_distance_for_entities`: optional, default: -1. Requires `apply_to_nearby` to be true. The maximal distance for the effect to apply on nearby entites.
 - `amount_of_entities_to_apply_to`: optional, default: -1. Requires `apply_to_nearby` to be true. The amount of entities the effect applies to. If negative, every within range will gain the effect.
 </details>
 
