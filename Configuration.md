@@ -18,6 +18,14 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
+### playerCanTriggerHostiles
+
+**Default:** true
+
+*If true, the player can cause hostiles to attack via right-clicking.*
+
+***
+
 ### shapesEquipArmor
 
 **Default:** true
@@ -42,19 +50,19 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
-### wolvesAttack2ndShapedPrey
+### hunterAttackAsPreyMorphedPlayer
 
 **Default:** true
 
-*Whether Wolves will attack Players with a shape that the Wolf would normally hunt (Sheep, Fox, Skeleton).*
+*If false, this disables the [PreySkill](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills#PreySkill).*
 
 ***
 
-### ownedWolvesAttack2ndShapedPrey
+### ownedHunterAttackAsPreyMorphedPlayer
 
 **Default:** false
 
-*Whether owned Wolves will attack Players with a shape that the Wolf would normally hunt (Sheep, Fox, Skeleton).*
+*If false, the [PreySkill](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills#PreySkill) doesn't cause owned hunter (e.g. tamed wolves) to hunt the player.*
 
 ***
 
@@ -63,14 +71,6 @@ This explains the config-file, saved as `config/walkers.json`.
 **Default:** true
 
 *Whether Villagers will run from Players morphed as shapes villagers normally run from (Zombies).*
-
-***
-
-### foxesAttack2ndShapedPrey
-
-**Default:** true
-
-*Whether Foxes will attack Players with a shape that the Fox would normally hunt (Fish, Chicken).*
 
 ***
 
