@@ -167,7 +167,10 @@ If you've understood the above code, you'll find your way around this, too.
       },
       {
         "nbt_type": "int",
-        "nbt_field": "Color"
+        "nbt_field": "Color",
+        "parameters": {
+          "16": "0"
+        }
       }
     ]
   }
@@ -177,36 +180,7 @@ If you've understood the above code, you'll find your way around this, too.
 You'll notice that more than one `nbt` is specified. In this example, a sheep with the variant id `0` will have an empty `CustomName` (since no `parameters` entry is specified) and a color of `0`.
 If the variant id equals `16` the sheep will have the `CustomName` `"\jeb_\"` because it's specified in the respective `parameters` list and a `Color` of 16. You won't notice the Color of `16` though, since there isn't a color with that id.
 
-Note that the order is important in this example since it's the priority at the same time. That's since while unlocking (even with commands) the game will first check the first NBT Entry, then the second and so on.
-Therefore, if your Variant id is `16` and you first specified the `Color` and then the `CustomName` (see below), the game will notice that the color is zero (because "jeb_"-Sheep have a white color which just isn't shown) and therefore set the variant id to zero no matter what the `CustomName` is set to.
-This will effectively ignore the second NBT Entry.
-
-<details>
-    <summary>Wrong Example <i>(Click to expand)</i></summary>
-
-```JSON
-{
-  "entity_type": "minecraft:sheep",
-  "type_provider": {
-    "range": 16,
-    "nbt": [
-      {
-        "nbt_type": "int",
-        "nbt_field": "Color"
-      },
-      {
-        "nbt_type": "string",
-        "nbt_field": "CustomName",
-        "is_mutable": true,
-        "parameters": {
-          "16": "\"jeb_\""
-        }
-      }
-    ]
-  }
-}
-```
-</details>
+Note that it's important to specify parameters with multiple nbt tags. Every `jeb_`-sheep has technically a white color, so you have to specify the parameters for this.
 
 ***
 
