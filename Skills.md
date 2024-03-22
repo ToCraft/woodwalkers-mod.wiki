@@ -176,7 +176,7 @@ Only recommended for mobs which also have a humanoid model. This scales the hitb
 
 # InstantDieOnDamageTypeSkill
 
-This instant kills you if you get damage of the specified type.
+This instant kills you if you get damage of the specified type. <strong>Doesn't work properly on 1.18.2 when registered via datapacks.</strong>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
