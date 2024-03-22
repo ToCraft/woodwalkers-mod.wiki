@@ -33,3 +33,6 @@
 [Register Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Abilities)
 
 [Register Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Variants)
+
+[Entity Blacklist](https://github.com/ToCraft/woodwalkers-mod/wiki/Entity%20Blacklist)
+
