@@ -17,5 +17,5 @@ In this folder, you can create a JSON-file. I recommend naming it like `minecraf
 }
 ```
 
-- `entity_types`: a list of entity types, the specified skills should apply to. <strong>This doesn't override alreaqdy registered skills for the specified entity types.</strong>
+- `entity_types`: a list of entity types, the specified skills should apply to. <strong>This doesn't override already registered skills for the specified entity types.</strong>
 - `skils`: The skills that should be applied to the entity types. The `type` specifies the exact skill. you might require additional parameters. Take a look at the [Skills](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills) for more details.
