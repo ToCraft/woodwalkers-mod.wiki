@@ -2,7 +2,7 @@ Now, you can register skills per entity type yourself via datapacks!
 
 `data\<your_namespace>\walkers\skills`
 
-In this folder, you can create a JSON-file. I recommend naming it like `minecraft_wolf.json` if you're registering a Skill for the `minecraft:wolf` or `flying.json` if you're registering the [FlyingSkill](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills#FlyingSkill) for multiple mobs
+In this folder, you can create a JSON-file. I recommend naming it like `minecraft_wolf.json` if you're registering a Skill for the `minecraft:wolf` or `flying.json` if you're registering e.g. the [FlyingSkill](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills#FlyingSkill) for multiple mobs.
 Now, sadly you can't create a new ability just yet, but you can register an existing one for other entities, here's an example:
 
 ```JSON
