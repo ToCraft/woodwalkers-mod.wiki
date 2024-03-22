@@ -18,5 +18,5 @@ Now, sadly you can't create a new ability just yet, but you can register an exis
 }
 ```
 
-- `entity_types`: a list of entity types, the specified skills should apply to. <strong>This doesn't override skills.</strong>
+- `entity_types`: a list of entity types, the specified skills should apply to. <strong>This doesn't override alreaqdy registered skills for the specified entity types.</strong>
 - `skils`: The skills that should be applied to the entity types. The `type` specifies the exact skill. you might require additional parameters. Take a look at the [Skills](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills) for more details.
