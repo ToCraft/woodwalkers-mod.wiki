@@ -1,0 +1,448 @@
+Skills are buffs and debuffs that a mob can implicit.
+
+# AquaticSkill
+
+Most mobs with this skill can swim faster and breath underwater.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:turtle"
+  ],
+  "skills": [
+    {
+      "type": "walkers:aquatic",
+      "is_aquatic": 1
+    }
+  ]
+}
+```
+
+`is_aquatic`: optional, default: 0. Possible values: 0 - water mob, 1 - land and water mob, 2 - land mob
+
+</details>
+
+# BurnInDaylightSkill
+
+e.g. Zombies burn in daylight 
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:zombie"
+  ],
+  "skills": [
+    {
+      "type": "walkers:burn_in_daylight",
+      "burn_in_moonlight_instead": false
+    }
+  ]
+}
+```
+
+- `burn_in_moonlight_instead`: optional, default: false
+
+</details>
+
+# CantSwimSkill
+
+Disable the swimming mechanism.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:iron_golem"
+  ],
+  "skills": [
+    {
+      "type": "walkers:cant_swim"
+    }
+  ]
+}
+```
+
+</details>
+
+# ClimbBlocksSkill
+
+Climb blocks like spiders!
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:spider"
+  ],
+  "skills": [
+    {
+      "type": "walkers:climb_blocks",
+      "horizontal_collision": true,
+      "valid_blocks": [
+        "minecaft:cobweb"
+      ],
+      "invalid_blocks": [
+        "minecraft:bedrock"
+      ]
+    }
+  ]
+}
+```
+
+- `horizontal_collision`: optional, default is true. If true, the skill applies on horizontal collision (e.g. when walking against a wall), if false, the skill applies only when in a block (e.g. cobweb, ladder).
+- `valid_blocks`: optional. If not specified, every block is possible (except `invalid_blocks`)
+- `invalid_blocks`: optional, Disallow every listed block to be climbable with this skill
+</details>
+
+# FearedSkill
+
+Make mobs run away from you (like Skeletons run from Wolves).
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:wolf"
+  ],
+  "skills": [
+    {
+      "type": "walkers:feared",
+      "fearful": [
+        "minecraft:skeleton"
+      ]
+    }
+  ]
+}
+```
+
+- `fearful`: required, the list of mobs which run away.
+</details>
+
+# FlyingSkill
+
+Fly like bats!
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:bat"
+  ],
+  "skills": [
+    {
+      "type": "walkers:flying",
+      "slow_falling": true
+    }
+  ]
+}
+```
+
+- `slow_falling`: optional, default: true. Should the [SlowFallingSkill](#SlowFallingSkill) be automatically implemented?
+</details>
+
+# HumanoidSkill
+
+Only recommended for mobs which also have a humanoid model. This scales the hitbox according to the model.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:zombie"
+  ],
+  "skills": [
+    {
+      "type": "walkers:humanoid"
+    }
+  ]
+}
+```
+</details>
+
+# InstantDieOnDamageTypeSkill
+
+This instant kills you if you get damage of the specified type.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:turtle"
+  ],
+  "skills": [
+    {
+      "type": "walkers:instant_die_on_damage_type",
+      "damage_type": "minecraft:lightning_bolt"
+    }
+  ]
+}
+```
+
+- `damage_type`: required, the damage type that instant kills you.
+</details>
+
+# MobEffectSkill
+
+Probably the most used skill. This applies a mob effect on the player or nearby ones.
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:dolphin"
+  ],
+  "skills": [
+    {
+      "type": "walkers:mob_effect",
+      "mob_effect": {
+        "id": "minecraft:dolphins_grace",
+        "duration": 0,
+        "amplifier": 0
+      },
+      "show_in_inventory": true,
+      "apply_to_self": "true",
+      "apply_to_nearby": 0,
+      "max_distance_for_entities": -1,
+      "amount_of_entities_to_apply_to": -10
+    }
+  ]
+}
+```
+
+- `mob_effect`: required. The mob effect the player should receive. Must contain `id` (ResourceLocation), `duration` (Integer), `amplifier` (Integer). Can contain `ambient` (Boolean), `show_particles` (Boolean), `show_icon` (Boolean), `hidden_effect` (A whole new MobEffectInstance like this one)
+- `show_in_inventory`: optional, default: true. If false and `apply_to_self` is true, the effect won't be visible to the player.
+- `apply_to_self`: optional, default: true. If true, the effect will be applied to the player.
+- `apply_to_nearby`: optional, default: -1. Requires `apply_to_nearby` to be true. Should nearby entities get it? negative - no, 0 - player only, 1 - mobs only, 2 - players and mobs
+- `max_distance_for_entities`: optional, default: -1. The maximal distance for the effect to apply on nearby entites.
+- `amount_of_entities_to_apply_to`: optional, default: -1. Requires `apply_to_nearby` to be true. The amount of entities the effect applies to. If negative, every within range will gain the effect.
+</details>
+
+# NoPhysicsSkill
+
+This allows you to fly through blocks (or fall, if you don't have [flying](#FlyingSkill)).
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:vex"
+  ],
+  "skills": [
+    {
+      "type": "walkers:no_physics"
+    }
+  ]
+}
+```
+</details>
+
+# PreySkill
+
+Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:skeleton"
+  ],
+  "skills": [
+    {
+      "type": "walkers:prey",
+      "hunter": [
+        "minecraft:wolf"
+      ]
+    }
+  ]
+}
+```
+
+- `hunter`: required, the list of mobs which hunt you.
+</details>
+
+# ReinforcementsSkill
+
+Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hurt you).
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:wolf"
+  ],
+  "skills": [
+    {
+      "type": "walkers:reinforcements",
+      "range": 32,
+      "reinforcements": [
+        "minecraft:wolf"
+      ]
+    }
+  ]
+}
+```
+
+- `range`: optional, default: 32. The range where reinforcements shall be alarmed.
+- `reinforcements`: optional, default: the entity type you're morphed as. The reinforcements to be called.
+</details>
+
+# RiderSkill
+
+Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hurt you).
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:skeleton"
+  ],
+  "skills": [
+    {
+      "type": "walkers:rider",
+      "rideable": [
+        "minecraft:spider"
+      ]
+    }
+  ]
+}
+```
+
+- `rideable`: required. The mobs you can ride with this skill.
+</details>
+
+# SlowFallingSkill
+
+You get slow falling unless you crouch.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:chicken"
+  ],
+  "skills": [
+    {
+      "type": "walkers:slow_falling"
+    }
+  ]
+}
+```
+</details>
+
+# StandOnFluidSkill
+
+You get slow falling unless you crouch.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:strider"
+  ],
+  "skills": [
+    {
+      "type": "walkers:stand_on_fluid",
+      "fluid": "minecraft:lava"
+    }
+  ]
+}
+```
+
+- `fluid`: required. The fluid you can stand on.
+</details>
+
+# TemperatureSkill
+
+Hurt the player if it's to warm or to cold.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:snow_golem"
+  ],
+  "skills": [
+    {
+      "type": "walkers:temperature",
+      "cold_enough_to_snow": true
+    }
+  ]
+}
+```
+
+- `cold_enough_to_snow`: optional, default: true. If true, the player gets hurt if it can't snow. If false, the player gets hurt if it can snow.
+</details>
+
+# UndrownableSkill
+
+These mobs can't drown but don't regain air underwater.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:snow_golem"
+  ],
+  "skills": [
+    {
+      "type": "walkers:undrownable"
+    }
+  ]
+}
+```
+</details>
+
+# WalkOnPowderSnow
+
+The player can walk on [powder snow](https://minecraft.wiki/w/Powder_Snow) with this skill.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:rabbit"
+  ],
+  "skills": [
+    {
+      "type": "walkers:walk_on_powder_snow"
+    }
+  ]
+}
+```
+</details>

@@ -16,6 +16,8 @@
 
 [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants)
 
+[Skills](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills)
+
 ## Admin / Operators
 
 [Commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands)
@@ -26,7 +28,7 @@
 
 ## Datapack Guides
 
-[EntityTags](https://github.com/ToCraft/woodwalkers-mod/wiki/EntityTags)
+[Register Skills](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Skills)
 
 [Register Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Abilities)
 
