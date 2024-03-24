@@ -179,7 +179,7 @@ Fly like bats!
 }
 ```
 
-- `slow_falling`: optional, default: true. Should the [SlowFallingSkill](##SlowFallingSkill) be automatically implemented?
+- `slow_falling`: optional, default: true. Should the [SlowFallingSkill](#SlowFallingSkill) be automatically implemented?
 </details>
 
 ***
@@ -279,7 +279,7 @@ Probably the most used skill. This applies a mob effect on the player or nearby 
 
 ## NoPhysicsSkill
 
-This allows you to fly through blocks (or fall, if you don't have [flying](##FlyingSkill)).
+This allows you to fly through blocks (or fall, if you don't have [flying](#FlyingSkill)).
 
 #### Icon
 
@@ -368,7 +368,7 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
 
 ## RiderSkill
 
-Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hurt you).
+Ride mobs that are normally not rideable (e.g. you can ride spiders as a skeleton).
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>

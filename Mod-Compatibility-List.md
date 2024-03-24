@@ -100,6 +100,9 @@ All officially compatible mods are listed below and how widely they are supporte
 
 ***
 
+### Mob Battle Mod
+
+***
 ### Naturalist
 
 ***
