@@ -1,8 +1,15 @@
 Skills are buffs and debuffs that a mob can implicit.
 
-# AquaticSkill
+***
+
+### AquaticSkill
 
 Most mobs with this skill can swim faster and breath underwater.
+
+#### Icon
+
+- <img src="https://minecraft.wiki/images/Heart_of_the_Sea_JE1_BE2.png" alt="drawing" width="64"/> - water mobs
+- <img src="https://minecraft.wiki/images/Water_Breathing_JE2_BE2.png" alt="drawing" width="64"/> - "water & land" mobs
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -25,9 +32,15 @@ Most mobs with this skill can swim faster and breath underwater.
 
 </details>
 
-# BurnInDaylightSkill
+***
 
-e.g. Zombies burn in daylight 
+## BurnInDaylightSkill
+
+e.g. Zombies burn in daylight
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/Fire_1_%28texture%29_JE2-a2.gif" alt="drawing" width="64"/>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -50,7 +63,9 @@ e.g. Zombies burn in daylight
 
 </details>
 
-# CantSwimSkill
+***
+
+## CantSwimSkill
 
 Disable the swimming mechanism.
 
@@ -72,9 +87,15 @@ Disable the swimming mechanism.
 
 </details>
 
-# ClimbBlocksSkill
+***
+
+## ClimbBlocksSkill
 
 Climb blocks like spiders!
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/Invicon_Vines.png" alt="drawing" width="64"/>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -104,7 +125,9 @@ Climb blocks like spiders!
 - `invalid_blocks`: optional, Disallow every listed block to be climbable with this skill
 </details>
 
-# FearedSkill
+***
+
+## FearedSkill
 
 Make mobs run away from you (like Skeletons run from Wolves).
 <details>
@@ -129,9 +152,15 @@ Make mobs run away from you (like Skeletons run from Wolves).
 - `fearful`: required, the list of mobs which run away.
 </details>
 
-# FlyingSkill
+***
+
+## FlyingSkill
 
 Fly like bats!
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/Invicon_Elytra.png" alt="drawing" width="64"/>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -150,10 +179,12 @@ Fly like bats!
 }
 ```
 
-- `slow_falling`: optional, default: true. Should the [SlowFallingSkill](#SlowFallingSkill) be automatically implemented?
+- `slow_falling`: optional, default: true. Should the [SlowFallingSkill](##SlowFallingSkill) be automatically implemented?
 </details>
 
-# HumanoidSkill
+***
+
+## HumanoidSkill
 
 Only recommended for mobs which also have a humanoid model. This scales the hitbox according to the model.
 
@@ -174,7 +205,9 @@ Only recommended for mobs which also have a humanoid model. This scales the hitb
 ```
 </details>
 
-# InstantDieOnDamageTypeSkill
+***
+
+## InstantDieOnDamageTypeSkill
 
 This instant kills you if you get damage of the specified type. <strong>Doesn't work properly on 1.18.2 when registered via datapacks.</strong>
 
@@ -198,9 +231,16 @@ This instant kills you if you get damage of the specified type. <strong>Doesn't 
 - `damage_type`: required, the damage type that instant kills you.
 </details>
 
-# MobEffectSkill
+***
+
+## MobEffectSkill
 
 Probably the most used skill. This applies a mob effect on the player or nearby ones.
+
+#### Icon
+
+*The icon equals the effect icon.*
+
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
 
@@ -235,9 +275,15 @@ Probably the most used skill. This applies a mob effect on the player or nearby 
 - `amount_of_entities_to_apply_to`: optional, default: -1. Requires `apply_to_nearby` to be true. The amount of entities the effect applies to. If negative, every within range will gain the effect.
 </details>
 
-# NoPhysicsSkill
+***
 
-This allows you to fly through blocks (or fall, if you don't have [flying](#FlyingSkill)).
+## NoPhysicsSkill
+
+This allows you to fly through blocks (or fall, if you don't have [flying](##FlyingSkill)).
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/thumb/Eye_of_Ender_JE2_BE2.png/150px-Eye_of_Ender_JE2_BE2.png" alt="drawing" width="64"/>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -256,7 +302,9 @@ This allows you to fly through blocks (or fall, if you don't have [flying](#Flyi
 ```
 </details>
 
-# PreySkill
+***
+
+## PreySkill
 
 Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
 
@@ -282,9 +330,15 @@ Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
 - `hunter`: required, the list of mobs which hunt you.
 </details>
 
-# ReinforcementsSkill
+***
+
+## ReinforcementsSkill
 
 Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hurt you).
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/Iron_Sword_JE2_BE2.png" alt="drawing" width="64"/>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -310,7 +364,9 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
 - `reinforcements`: optional, default: the entity type you're morphed as. The reinforcements to be called.
 </details>
 
-# RiderSkill
+***
+
+## RiderSkill
 
 Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hurt you).
 
@@ -336,9 +392,15 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
 - `rideable`: required. The mobs you can ride with this skill.
 </details>
 
-# SlowFallingSkill
+***
+
+## SlowFallingSkill
 
 You get slow falling unless you crouch.
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/Slow_Falling_JE1_BE1.png" alt="drawing" width="64"/>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -357,9 +419,15 @@ You get slow falling unless you crouch.
 ```
 </details>
 
-# StandOnFluidSkill
+***
+
+## StandOnFluidSkill
 
 You get slow falling unless you crouch.
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/thumb/Oak_Boat_JE4_BE2.png/150px-Oak_Boat_JE4_BE2.png" alt="drawing" width="64"/>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -381,7 +449,9 @@ You get slow falling unless you crouch.
 - `fluid`: required. The fluid you can stand on.
 </details>
 
-# TemperatureSkill
+***
+
+## TemperatureSkill
 
 Hurt the player if it's to warm or to cold.
 
@@ -405,7 +475,9 @@ Hurt the player if it's to warm or to cold.
 - `cold_enough_to_snow`: optional, default: true. If true, the player gets hurt if it can't snow. If false, the player gets hurt if it can snow.
 </details>
 
-# UndrownableSkill
+***
+
+## UndrownableSkill
 
 These mobs can't drown but don't regain air underwater.
 
@@ -426,9 +498,15 @@ These mobs can't drown but don't regain air underwater.
 ```
 </details>
 
-# WalkOnPowderSnow
+***
+
+## WalkOnPowderSnow
 
 The player can walk on [powder snow](https://minecraft.wiki/w/Powder_Snow) with this skill.
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/thumb/Snowball_JE3_BE3.png/150px-Snowball_JE3_BE3.png" alt="drawing" width="64"/>
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>

@@ -18,6 +18,8 @@
 
 [Skills](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills)
 
+---
+
 ## Admin / Operators
 
 [Commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands)
