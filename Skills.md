@@ -143,13 +143,17 @@ Make mobs run away from you (like Skeletons run from Wolves).
       "type": "walkers:feared",
       "fearful": [
         "minecraft:skeleton"
+      ],
+      "fearful_tags": [
+        "namespace:tag"
       ]
     }
   ]
 }
 ```
 
-- `fearful`: required, the list of mobs which run away.
+- `fearful`: optional if `fearful_tags` is present, the list of mobs which run away.
+- - `fearful_tags`: optional if `fearful` is present, the list of entity tags which run away.
 </details>
 
 ***
@@ -321,13 +325,17 @@ Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
       "type": "walkers:prey",
       "hunter": [
         "minecraft:wolf"
+      ],
+      "hunter_tags": [
+        "namespace:tag"
       ]
     }
   ]
 }
 ```
 
-- `hunter`: required, the list of mobs which hunt you.
+- `hunter`: optional if `hunter_tags` is present, the list of mobs which hunt you.
+- - `hunter_tags`: optional if `hunter` is present, the list of entity tags which hunt you.
 </details>
 
 ***
@@ -354,6 +362,9 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
       "range": 32,
       "reinforcements": [
         "minecraft:wolf"
+      ],
+      "reinforcement_tags": [
+        "namespace:tag"
       ]
     }
   ]
@@ -362,6 +373,7 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
 
 - `range`: optional, default: 32. The range where reinforcements shall be alarmed.
 - `reinforcements`: optional, default: the entity type you're morphed as. The reinforcements to be called.
+- `reinforcement_tags`: optional, default: empty. The reinforcement tags to be called.
 </details>
 
 ***
@@ -383,13 +395,17 @@ Ride mobs that are normally not rideable (e.g. you can ride spiders as a skeleto
       "type": "walkers:rider",
       "rideable": [
         "minecraft:spider"
+      ],
+      "rideable_tags": [
+        "namespace:tag"
       ]
     }
   ]
 }
 ```
 
-- `rideable`: required. The mobs you can ride with this skill.
+- `rideable`: optional if `rideable_tags` is present. The mobs you can ride with this skill.
+- `rideable_tags`: optional if `rideable` is present. The entity tags you can ride with this skill.
 </details>
 
 ***

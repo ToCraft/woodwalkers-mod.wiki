@@ -12,8 +12,14 @@ In this JSON-File, place the following text:
   "entity_types": [
     "modid:mob",
     "modid:other_mob"
+  ],
+  "entity_tags": [
+    "namespace:entitytag"
   ]
 }
 ```
 
-`entity_types` is your blacklist.
+- `entity_types` is your default blacklist.
+- `entity_tags` is a entity tag based blacklist.
+
+<strong>Note: You do not need to specify `entity_types` and `entity_tags`.</strong>
