@@ -23,6 +23,7 @@ Here is every command of this mod explained.
 `/walkers switchShape <player> <shape> <nbt>`
 
 *Changes the current shape of the specified player, with nbt if needed. For NBT, take a look at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at the [Minecraft-Wiki](https://minecraft.wiki) for specifying the tags.*
+*Use *`/walkers switchShape <player> normal`* to switch back to your normal player skin.*
 
 ***
 
