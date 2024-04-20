@@ -211,9 +211,9 @@ Only recommended for mobs which also have a humanoid model. This scales the hitb
 
 ***
 
-## InstantDieOnDamageTypeSkill
+## InstantDieOnDamageMsgSkill
 
-This instant kills you if you get damage of the specified type. <strong>Doesn't work properly on 1.18.2 when registered via datapacks.</strong>
+This instant kills you if you get damage with a specific message.
 
 <details>
     <summary>Example Implementation <i>(Click to expand)</i></summary>
@@ -225,8 +225,8 @@ This instant kills you if you get damage of the specified type. <strong>Doesn't 
   ],
   "skills": [
     {
-      "type": "walkers:instant_die_on_damage_type",
-      "damage_type": "minecraft:lightning_bolt"
+      "type": "walkers:instant_die_on_damage_msg",
+      "msgId": "lightningBolt"
     }
   ]
 }
