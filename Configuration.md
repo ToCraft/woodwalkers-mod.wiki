@@ -178,14 +178,6 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
-### logCommands
-
-**Default:** true
-
-*If true, `/walkers` commands will send feedback.*
-
-***
-
 ### flySpeed
 
 **Default:** 0.05
@@ -226,11 +218,11 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
-### specialShapeIsThirdShape
+### unlockEveryVariant
 
-**Default:** false
+**Default:** true
 
-*If true, Devs and Patreons will have a third shape, if false, devs will only have two variants of their second shape.*
+*This allows players to unlock every possible variant per entity type. This must be set to `true` for the variant menu to be available.*
 
 ***
 
