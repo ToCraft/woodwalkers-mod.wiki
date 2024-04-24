@@ -52,6 +52,12 @@ All officially compatible mods are listed below and how widely they are supporte
 
 ***
 
+### GoProne
+
+*<strong>Crash on World Join.</strong>*
+
+***
+
 ### Guard Villagers
 
 ***
