@@ -2,6 +2,28 @@ Skills are buffs and debuffs that a mob can implicit.
 
 ***
 
+### AttackForHealthSkill
+
+This disables the hunger. To heal, players must deal damage.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:turtle"
+  ],
+  "skills": [
+    {
+      "type": "walkers:attack_for_health"
+    }
+  ]
+}
+```
+
+</details>
+
 ### AquaticSkill
 
 Most mobs with this skill can swim faster and breath underwater.
@@ -120,9 +142,11 @@ Climb blocks like spiders!
 }
 ```
 
-- `horizontal_collision`: optional, default is true. If true, the skill applies on horizontal collision (e.g. when walking against a wall), if false, the skill applies only when in a block (e.g. cobweb, ladder).
+- `horizontal_collision`: optional, default is true. If true, the skill applies on horizontal collision (e.g. when
+  walking against a wall), if false, the skill applies only when in a block (e.g. cobweb, ladder).
 - `valid_blocks`: optional. If not specified, every block is possible (except `invalid_blocks`)
 - `invalid_blocks`: optional, Disallow every listed block to be climbable with this skill
+
 </details>
 
 ***
@@ -153,7 +177,9 @@ Make mobs run away from you (like Skeletons run from Wolves).
 ```
 
 - `fearful`: optional if `fearful_tags` is present, the list of mobs which run away.
-- - `fearful_tags`: optional if `fearful` is present, the list of entity tags which run away.
+-
+    - `fearful_tags`: optional if `fearful` is present, the list of entity tags which run away.
+
 </details>
 
 ***
@@ -183,7 +209,9 @@ Fly like bats!
 }
 ```
 
-- `slow_falling`: optional, default: true. Should the [SlowFallingSkill](#SlowFallingSkill) be automatically implemented?
+- `slow_falling`: optional, default: true. Should the [SlowFallingSkill](#SlowFallingSkill) be automatically
+  implemented?
+
 </details>
 
 ***
@@ -207,6 +235,7 @@ Only recommended for mobs which also have a humanoid model. This scales the hitb
   ]
 }
 ```
+
 </details>
 
 ***
@@ -233,6 +262,7 @@ This instant kills you if you get damage with a specific message.
 ```
 
 - `damage_type`: required, the damage type that instant kills you.
+
 </details>
 
 ***
@@ -271,15 +301,43 @@ Probably the most used skill. This applies a mob effect on the player or nearby 
 }
 ```
 
-- `mob_effect`: required. The mob effect the player should receive. Must contain `id` (ResourceLocation), `duration` (Integer), `amplifier` (Integer). Can contain `ambient` (Boolean), `show_particles` (Boolean), `show_icon` (Boolean)
-- `show_in_inventory`: optional, default: true. If false and `apply_to_self` is true, the effect won't be visible to the player.
+- `mob_effect`: required. The mob effect the player should receive. Must contain `id` (ResourceLocation), `duration` (
+  Integer), `amplifier` (Integer). Can contain `ambient` (Boolean), `show_particles` (Boolean), `show_icon` (Boolean)
+- `show_in_inventory`: optional, default: true. If false and `apply_to_self` is true, the effect won't be visible to the
+  player.
 - `apply_to_self`: optional, default: true. If true, the effect will be applied to the player.
-- `apply_to_nearby`: optional, default: -1. Should nearby entities get it? negative - no, 0 - player only, 1 - mobs only, 2 - players and mobs
-- `max_distance_for_entities`: optional, default: -1. Requires `apply_to_nearby` to be true. The maximal distance for the effect to apply on nearby entites.
-- `amount_of_entities_to_apply_to`: optional, default: -1. Requires `apply_to_nearby` to be true. The amount of entities the effect applies to. If negative, every within range will gain the effect.
+- `apply_to_nearby`: optional, default: -1. Should nearby entities get it? negative - no, 0 - player only, 1 - mobs
+  only, 2 - players and mobs
+- `max_distance_for_entities`: optional, default: -1. Requires `apply_to_nearby` to be true. The maximal distance for
+  the effect to apply on nearby entites.
+- `amount_of_entities_to_apply_to`: optional, default: -1. Requires `apply_to_nearby` to be true. The amount of entities
+  the effect applies to. If negative, every within range will gain the effect.
+
 </details>
 
 ***
+
+## NocturnalSkill
+
+Sleep on the day, wake up at night.
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:dolphin"
+  ],
+  "skills": [
+    {
+      "type": "walkers:nocturnal"
+    }
+  ]
+}
+```
+
+</details>
 
 ## NoPhysicsSkill
 
@@ -304,6 +362,7 @@ This allows you to fly through blocks (or fall, if you don't have [flying](#Flyi
   ]
 }
 ```
+
 </details>
 
 ***
@@ -335,7 +394,9 @@ Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
 ```
 
 - `hunter`: optional if `hunter_tags` is present, the list of mobs which hunt you.
-- - `hunter_tags`: optional if `hunter` is present, the list of entity tags which hunt you.
+-
+    - `hunter_tags`: optional if `hunter` is present, the list of entity tags which hunt you.
+
 </details>
 
 ***
@@ -374,6 +435,7 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
 - `range`: optional, default: 32. The range where reinforcements shall be alarmed.
 - `reinforcements`: optional, default: the entity type you're morphed as. The reinforcements to be called.
 - `reinforcement_tags`: optional, default: empty. The reinforcement tags to be called.
+
 </details>
 
 ***
@@ -406,6 +468,7 @@ Ride mobs that are normally not rideable (e.g. you can ride spiders as a skeleto
 
 - `rideable`: optional if `rideable_tags` is present. The mobs you can ride with this skill.
 - `rideable_tags`: optional if `rideable` is present. The entity tags you can ride with this skill.
+
 </details>
 
 ***
@@ -433,6 +496,7 @@ You get slow falling unless you crouch.
   ]
 }
 ```
+
 </details>
 
 ***
@@ -463,6 +527,7 @@ You get slow falling unless you crouch.
 ```
 
 - `fluid`: required. The fluid you can stand on.
+
 </details>
 
 ***
@@ -488,7 +553,9 @@ Hurt the player if it's to warm or to cold.
 }
 ```
 
-- `cold_enough_to_snow`: optional, default: true. If true, the player gets hurt if it can't snow. If false, the player gets hurt if it can snow.
+- `cold_enough_to_snow`: optional, default: true. If true, the player gets hurt if it can't snow. If false, the player
+  gets hurt if it can snow.
+
 </details>
 
 ***
@@ -512,6 +579,7 @@ These mobs can't drown but don't regain air underwater.
   ]
 }
 ```
+
 </details>
 
 ***
@@ -539,4 +607,5 @@ The player can walk on [powder snow](https://minecraft.wiki/w/Powder_Snow) with 
   ]
 }
 ```
+
 </details>

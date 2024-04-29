@@ -29,7 +29,7 @@ Bellow are the variant names, if they exist.
 
 ### Goat
 
-*Screaming and normal.*
+*Screaming, normal and every version with different horns.*
 
 ***
 
@@ -89,7 +89,7 @@ Bellow are the variant names, if they exist.
 
 ### Tropical Fish
 
-*Only different forms work. **Color variants don't work, since they're basically endless.***
+*Every common variant works.*
 
 ***
 

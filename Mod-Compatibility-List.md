@@ -109,6 +109,13 @@ All officially compatible mods are listed below and how widely they are supporte
 ### Mob Battle Mod
 
 ***
+
+### Mob Mob Variants
+
+*Cat, Chicken, Cow, Skeleton, Spider, Wolf and Wolf Variants are automatically detected.*
+
+***
+
 ### Naturalist
 
 ***

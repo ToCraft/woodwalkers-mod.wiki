@@ -208,3 +208,12 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 *You can eat the grass block below you while looking at it.*
 
+***
+
+### RaidAbility
+#### Default for: `minecraft:raiders`
+
+**Default Cooldown:** 120s
+
+*Start a raid yourself!*
+
