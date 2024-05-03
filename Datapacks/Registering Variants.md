@@ -184,6 +184,112 @@ Note that it's important to specify parameters with multiple nbt tags. Every `je
 
 ***
 
+## Advanced NBT Method
+
+As of Walkers 4.4, there is a new option to register variants.
+So, previously, we created a file looking like this:
+
+```JSON
+{
+  "entity_type": "minecraft:snow_golem",
+  "type_provider": {
+    "fallback": 1,
+    "nbt": [
+      {
+        "nbt_type": "BOOLEAN",
+        "nbt_field": "Pumpkin"
+      }
+    ]
+  }
+}
+```
+
+Now, we can simplify those scripts. Here's an example (I've stripped it to 6 colors instead of 16):
+```JSON
+{
+  "entity_type": "minecraft:sheep",
+  "type_provider": {
+    "nbt": {
+      "variants": {
+        "0": {
+          "Color": 0
+        },
+        "1": {
+          "Color": 1
+        },
+        "2": {
+          "Color": 2
+        },
+        "3": {
+          "Color": 3
+        },
+        "4": {
+          "Color": 4
+        },
+        "5": {
+          "Color": 5
+        }
+      }
+    }
+  }
+}
+```
+
+You'll notice the new `variants` key and that the NBT is registered completely different. This allows datapack creators to register the NBT to the Variant, so it's easier to understand how the mod works.
+Of course it's also possible with multiple NBT Keys:
+```JSON
+{
+  "entity_type": "minecraft:bee",
+  "type_provider": {
+    "nbt": {
+      "variants": {
+        "0": {
+          "HasStung": false,
+          "HasNectar": false
+        },
+        "1": {
+          "HasStung": true,
+          "HasNectar": false
+        },
+        "2": {
+          "HasStung": false,
+          "HasNectar": true
+        },
+        "3": {
+          "HasStung": true,
+          "HasNectar": true
+        }
+      }
+    }
+  }
+}
+```
+
+Using a StringTag, the script would look like this:
+```JSON
+{
+  "entity_type": "namespace:entity",
+  "type_provider": {
+    "nbt": {
+      "variants": {
+        "0": {
+          "someNBTKey": "someValue",
+          "otherNBTKey": false
+        },
+        "1": {
+          "2ndNbtKey": "hello world",
+          "otherNBTKey": true
+        }
+      }
+    }
+  }
+}
+```
+
+Again, you'll notice that the NBT Tags don't have to be in every variant. Only the registered tag will be checked per variant.
+
+***
+
 ## Custom Names for Variants
 
 If you like to specify a name for your Variant you can do so with the following:
