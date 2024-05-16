@@ -44,13 +44,15 @@ Most mobs with this trait can swim faster and breath underwater.
   "traits": [
     {
       "type": "walkers:aquatic",
-      "is_aquatic": 1
+      "isAquatic": true,
+      "isLand": false
     }
   ]
 }
 ```
 
-`is_aquatic`: optional, default: 0. Possible values: 0 - water mob, 1 - land and water mob, 2 - land mob
+`isAquatic`: optional, default: true. If a mob is aquatic, it can breathe underwater and swim faster
+`isLand`: optional, default: false. If a mob is a land mob, it can breathe at land.
 
 </details>
 
