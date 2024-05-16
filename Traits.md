@@ -1,8 +1,8 @@
-Skills are buffs and debuffs that a mob can implicit.
+Traits are buffs and debuffs that a mob can implicit.
 
 ***
 
-### AttackForHealthSkill
+### AttackForHealthTrait
 
 This disables the hunger. To heal, players must deal damage.
 
@@ -14,7 +14,7 @@ This disables the hunger. To heal, players must deal damage.
   "entity_types": [
     "minecraft:turtle"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:attack_for_health"
     }
@@ -24,9 +24,9 @@ This disables the hunger. To heal, players must deal damage.
 
 </details>
 
-### AquaticSkill
+### AquaticTrait
 
-Most mobs with this skill can swim faster and breath underwater.
+Most mobs with this trait can swim faster and breath underwater.
 
 #### Icon
 
@@ -41,7 +41,7 @@ Most mobs with this skill can swim faster and breath underwater.
   "entity_types": [
     "minecraft:turtle"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:aquatic",
       "is_aquatic": 1
@@ -56,7 +56,7 @@ Most mobs with this skill can swim faster and breath underwater.
 
 ***
 
-## BurnInDaylightSkill
+## BurnInDaylightTrait
 
 e.g. Zombies burn in daylight
 
@@ -72,7 +72,7 @@ e.g. Zombies burn in daylight
   "entity_types": [
     "minecraft:zombie"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:burn_in_daylight",
       "burn_in_moonlight_instead": false
@@ -87,7 +87,7 @@ e.g. Zombies burn in daylight
 
 ***
 
-## CantSwimSkill
+## CantSwimTrait
 
 Disable the swimming mechanism.
 
@@ -99,7 +99,7 @@ Disable the swimming mechanism.
   "entity_types": [
     "minecraft:iron_golem"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:cant_swim"
     }
@@ -111,7 +111,7 @@ Disable the swimming mechanism.
 
 ***
 
-## ClimbBlocksSkill
+## ClimbBlocksTrait
 
 Climb blocks like spiders!
 
@@ -127,7 +127,7 @@ Climb blocks like spiders!
   "entity_types": [
     "minecraft:spider"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:climb_blocks",
       "horizontal_collision": true,
@@ -142,16 +142,16 @@ Climb blocks like spiders!
 }
 ```
 
-- `horizontal_collision`: optional, default is true. If true, the skill applies on horizontal collision (e.g. when
-  walking against a wall), if false, the skill applies only when in a block (e.g. cobweb, ladder).
+- `horizontal_collision`: optional, default is true. If true, the trait applies on horizontal collision (e.g. when
+  walking against a wall), if false, the trait applies only when in a block (e.g. cobweb, ladder).
 - `valid_blocks`: optional. If not specified, every block is possible (except `invalid_blocks`)
-- `invalid_blocks`: optional, Disallow every listed block to be climbable with this skill
+- `invalid_blocks`: optional, Disallow every listed block to be climbable with this trait
 
 </details>
 
 ***
 
-## FearedSkill
+## FearedTrait
 
 Make mobs run away from you (like Skeletons run from Wolves).
 <details>
@@ -162,7 +162,7 @@ Make mobs run away from you (like Skeletons run from Wolves).
   "entity_types": [
     "minecraft:wolf"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:feared",
       "fearful": [
@@ -184,7 +184,7 @@ Make mobs run away from you (like Skeletons run from Wolves).
 
 ***
 
-## FlyingSkill
+## FlyingTrait
 
 Fly like bats!
 
@@ -200,7 +200,7 @@ Fly like bats!
   "entity_types": [
     "minecraft:bat"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:flying",
       "slow_falling": true
@@ -209,14 +209,14 @@ Fly like bats!
 }
 ```
 
-- `slow_falling`: optional, default: true. Should the [SlowFallingSkill](#SlowFallingSkill) be automatically
+- `slow_falling`: optional, default: true. Should the [SlowFallingTrait](#SlowFallingTrait) be automatically
   implemented?
 
 </details>
 
 ***
 
-## HumanoidSkill
+## HumanoidTrait
 
 Only recommended for mobs which also have a humanoid model. This scales the hitbox according to the model.
 
@@ -228,7 +228,7 @@ Only recommended for mobs which also have a humanoid model. This scales the hitb
   "entity_types": [
     "minecraft:zombie"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:humanoid"
     }
@@ -240,7 +240,7 @@ Only recommended for mobs which also have a humanoid model. This scales the hitb
 
 ***
 
-## InstantDieOnDamageMsgSkill
+## InstantDieOnDamageMsgTrait
 
 This instant kills you if you get damage with a specific message.
 
@@ -252,7 +252,7 @@ This instant kills you if you get damage with a specific message.
   "entity_types": [
     "minecraft:turtle"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:instant_die_on_damage_msg",
       "msgId": "lightningBolt"
@@ -267,9 +267,9 @@ This instant kills you if you get damage with a specific message.
 
 ***
 
-## MobEffectSkill
+## MobEffectTrait
 
-Probably the most used skill. This applies a mob effect on the player or nearby ones.
+Probably the most used trait. This applies a mob effect on the player or nearby ones.
 
 #### Icon
 
@@ -283,7 +283,7 @@ Probably the most used skill. This applies a mob effect on the player or nearby 
   "entity_types": [
     "minecraft:dolphin"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:mob_effect",
       "mob_effect": {
@@ -317,7 +317,7 @@ Probably the most used skill. This applies a mob effect on the player or nearby 
 
 ***
 
-## NocturnalSkill
+## NocturnalTrait
 
 Sleep on the day, wake up at night.
 
@@ -329,7 +329,7 @@ Sleep on the day, wake up at night.
   "entity_types": [
     "minecraft:dolphin"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:nocturnal"
     }
@@ -339,9 +339,9 @@ Sleep on the day, wake up at night.
 
 </details>
 
-## NoPhysicsSkill
+## NoPhysicsTrait
 
-This allows you to fly through blocks (or fall, if you don't have [flying](#FlyingSkill)).
+This allows you to fly through blocks (or fall, if you don't have [flying](#FlyingTrait)).
 
 #### Icon
 
@@ -355,7 +355,7 @@ This allows you to fly through blocks (or fall, if you don't have [flying](#Flyi
   "entity_types": [
     "minecraft:vex"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:no_physics"
     }
@@ -367,7 +367,7 @@ This allows you to fly through blocks (or fall, if you don't have [flying](#Flyi
 
 ***
 
-## PreySkill
+## PreyTrait
 
 Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
 
@@ -379,7 +379,7 @@ Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
   "entity_types": [
     "minecraft:skeleton"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:prey",
       "hunter": [
@@ -401,7 +401,7 @@ Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
 
 ***
 
-## ReinforcementsSkill
+## ReinforcementsTrait
 
 Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hurt you).
 
@@ -417,7 +417,7 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
   "entity_types": [
     "minecraft:wolf"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:reinforcements",
       "range": 32,
@@ -440,7 +440,7 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
 
 ***
 
-## RiderSkill
+## RiderTrait
 
 Ride mobs that are normally not rideable (e.g. you can ride spiders as a skeleton).
 
@@ -452,7 +452,7 @@ Ride mobs that are normally not rideable (e.g. you can ride spiders as a skeleto
   "entity_types": [
     "minecraft:skeleton"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:rider",
       "rideable": [
@@ -466,14 +466,14 @@ Ride mobs that are normally not rideable (e.g. you can ride spiders as a skeleto
 }
 ```
 
-- `rideable`: optional if `rideable_tags` is present. The mobs you can ride with this skill.
-- `rideable_tags`: optional if `rideable` is present. The entity tags you can ride with this skill.
+- `rideable`: optional if `rideable_tags` is present. The mobs you can ride with this trait.
+- `rideable_tags`: optional if `rideable` is present. The entity tags you can ride with this trait.
 
 </details>
 
 ***
 
-## SlowFallingSkill
+## SlowFallingTrait
 
 You get slow falling unless you crouch.
 
@@ -489,7 +489,7 @@ You get slow falling unless you crouch.
   "entity_types": [
     "minecraft:chicken"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:slow_falling"
     }
@@ -501,7 +501,7 @@ You get slow falling unless you crouch.
 
 ***
 
-## StandOnFluidSkill
+## StandOnFluidTrait
 
 You get slow falling unless you crouch.
 
@@ -517,7 +517,7 @@ You get slow falling unless you crouch.
   "entity_types": [
     "minecraft:strider"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:stand_on_fluid",
       "fluid": "minecraft:lava"
@@ -532,7 +532,7 @@ You get slow falling unless you crouch.
 
 ***
 
-## TemperatureSkill
+## TemperatureTrait
 
 Hurt the player if it's to warm or to cold.
 
@@ -544,7 +544,7 @@ Hurt the player if it's to warm or to cold.
   "entity_types": [
     "minecraft:snow_golem"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:temperature",
       "cold_enough_to_snow": true
@@ -560,7 +560,7 @@ Hurt the player if it's to warm or to cold.
 
 ***
 
-## UndrownableSkill
+## UndrownableTrait
 
 These mobs can't drown but don't regain air underwater.
 
@@ -572,7 +572,7 @@ These mobs can't drown but don't regain air underwater.
   "entity_types": [
     "minecraft:snow_golem"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:undrownable"
     }
@@ -586,7 +586,7 @@ These mobs can't drown but don't regain air underwater.
 
 ## WalkOnPowderSnow
 
-The player can walk on [powder snow](https://minecraft.wiki/w/Powder_Snow) with this skill.
+The player can walk on [powder snow](https://minecraft.wiki/w/Powder_Snow) with this trait.
 
 #### Icon
 
@@ -600,7 +600,7 @@ The player can walk on [powder snow](https://minecraft.wiki/w/Powder_Snow) with 
   "entity_types": [
     "minecraft:rabbit"
   ],
-  "skills": [
+  "traits": [
     {
       "type": "walkers:walk_on_powder_snow"
     }

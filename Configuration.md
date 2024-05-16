@@ -54,7 +54,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*If false, this disables the [PreySkill](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills#PreySkill).*
+*If false, this disables the [PreyTrait](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits#PreyTrait).*
 
 ***
 
@@ -62,7 +62,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*If false, the [PreySkill](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills#PreySkill) doesn't cause owned hunter (e.g. tamed wolves) to hunt the player.*
+*If false, the [PreyTrait](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits#PreyTrait) doesn't cause owned hunter (e.g. tamed wolves) to hunt the player.*
 
 ***
 

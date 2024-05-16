@@ -16,7 +16,7 @@
 
 [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants)
 
-[Skills](https://github.com/ToCraft/woodwalkers-mod/wiki/Skills)
+[Traits](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits)
 
 ---
 
@@ -30,7 +30,7 @@
 
 ## Datapack Guides
 
-[Register Skills](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Skills)
+[Register Traits](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Traits)
 
 [Register Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Abilities)
 
