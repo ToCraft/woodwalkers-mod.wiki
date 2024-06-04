@@ -89,6 +89,41 @@ e.g. Zombies burn in daylight
 
 ***
 
+## CantInteractTrait
+
+e.g. Raiders can't interact with villagers
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:raider"
+  ],
+  "traits": [
+    {
+      "type": "walkers:cant_interact",
+      "can_only_interact_with_listed": false,
+      "types": [
+        "minecraft:villager"
+      ],
+      "tags": [
+        "minecraft:raider"
+      ]
+    }
+  ]
+}
+```
+
+- `can_only_interact_with_listed`: optional, default: false. If true, the entity can only interact with listed entities. If false, the player can't interact with the listed entities.
+- `types`: optional, default: empty. The entity types where the player has to interact with in order for the trait to apply.
+- `tags`: optional, default: empty. The entity tags where the player has to interact with in order for the trait to apply.
+
+</details>
+
+***
+
 ## CantSwimTrait
 
 Disable the swimming mechanism.
