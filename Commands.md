@@ -14,7 +14,9 @@ Here is every command of this mod explained.
 
 `/walkers change2ndShape <player> shape <nbt>`
 
-*Changes the second shape of the specified player, with nbt if needed. For NBT, take a look at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at the [Minecraft-Wiki](https://minecraft.wiki) for specifying the tags.*
+*Changes the second shape of the specified player, with nbt if needed. For NBT, take a look
+at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at
+the [Minecraft-Wiki](https://minecraft.wiki) for specifying the tags.*
 
 ***
 
@@ -22,7 +24,9 @@ Here is every command of this mod explained.
 
 `/walkers switchShape <player> <shape> <nbt>`
 
-*Changes the current shape of the specified player, with nbt if needed. For NBT, take a look at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at the [Minecraft-Wiki](https://minecraft.wiki) for specifying the tags.*
+*Changes the current shape of the specified player, with nbt if needed. For NBT, take a look
+at [Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants) for possible Variants and at
+the [Minecraft-Wiki](https://minecraft.wiki) for specifying the tags.*
 *Use *`/walkers switchShape <player> normal`* to switch back to your normal player skin.*
 
 ***
@@ -33,8 +37,7 @@ Here is every command of this mod explained.
 
 *Prints the current second shape of the specified player.*
 
-
-## Blacklist/Whitelist Commands
+## Player Blacklist/Whitelist Commands
 
 `/walkers playerBlacklist`
 
@@ -42,7 +45,8 @@ Here is every command of this mod explained.
 
 `/walkers playerBlacklist isWhitelist [config_value]`
 
-*Prints the current config value or overwrites it. This effectively converts the blacklist  to a whitelist or the other way around.*
+*Prints the current config value or overwrites it. This effectively converts the blacklist to a whitelist or the other
+way around.*
 
 ***
 
@@ -67,3 +71,55 @@ Here is every command of this mod explained.
 `/walkers playerBlacklist list`
 
 *Prints the Display Names of the Players in the blacklist/whitelist or their UUID if they're offline.*
+
+***
+
+### preventUnlocking
+
+`/walkers playerBlacklist preventUnlocking <true/false>`
+
+*Whether the player blacklist/whitelist should prevent unlocking.*
+
+***
+
+### preventMorphing
+
+`/walkers playerBlacklist preventMorphing <true/false>`
+
+*Whether the player blacklist/whitelist should prevent morphing.*
+
+## Entity Blacklist Commands
+
+`/walkers entityBlacklist`
+
+***
+
+### add
+
+`/walkers entityBlacklist add <entity_type>`
+
+*Adds an entity type to the blacklist.*
+
+***
+
+### remove
+
+`/walkers entityBlacklist remove <entity_type>`
+
+*Removes an entity type from the blacklist.*
+
+***
+
+### list
+
+`/walkers entityBlacklist list`
+
+*Prints the currently blacklisted entity types.*
+
+***
+
+### clear
+
+`/walkers entityBlacklist clear`
+
+*Clears the entity blacklist.*
