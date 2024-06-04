@@ -1,4 +1,5 @@
-All officially compatible mods are listed below and how widely they are supported. If there is no comment, they are probably fully supported.
+All officially compatible mods are listed below and how widely they are supported. If there is no comment, they are
+probably fully supported.
 
 ***
 
@@ -15,6 +16,12 @@ All officially compatible mods are listed below and how widely they are supporte
 ### Aquamirae
 
 *bosses are blacklisted*
+
+***
+
+### Better Combat
+
+*Animations don't work in first person when morphed in order to prevent the player to see the head from the inside.*
 
 ***
 
@@ -122,8 +129,9 @@ All officially compatible mods are listed below and how widely they are supporte
 
 #### Potion Abilities
 
-*You're only able to unlock a potion-ability, if you're shaped as a normal player but still enabled an entity as second Shape, that also applies for using potion-abilities.
- Furthermore, If you're shape-ability is on cooldown, you can't use your potion-ability and vice versa.*
+*You're only able to unlock a potion-ability, if you're shaped as a normal player but still enabled an entity as second
+Shape, that also applies for using potion-abilities.
+Furthermore, If you're shape-ability is on cooldown, you can't use your potion-ability and vice versa.*
 
 ***
 
