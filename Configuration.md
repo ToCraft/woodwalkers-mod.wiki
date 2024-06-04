@@ -238,6 +238,12 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
+### entityBlacklist
+
+*Blacklist entity types (e.g. `minecraft:blaze`) to disable morphing into those.*
+
+***
+
 ### playerUUIDBlacklist
 
 *Blacklist Players with their UUIDs, so they can't unlock shapes. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#blacklistwhitelist-commands).*
@@ -249,3 +255,19 @@ This explains the config-file, saved as `config/walkers.json`.
 **Default:** false
 
 *True - the blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#blacklistwhitelist-commands).*
+
+***
+
+### blacklistPreventsUnlocking
+
+**Default:** true
+
+*Whether the player blacklist should prevent unlocking.*
+
+***
+
+### blacklistPreventsMorphing
+
+**Default:** true
+
+*Whether the player blacklist should prevent morphing.*
