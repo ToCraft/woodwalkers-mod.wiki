@@ -99,6 +99,12 @@ Bellow are the variant names, if they exist.
 
 ***
 
+### Wolf
+
+*Every Vanilla Variant works.*
+
+***
+
 ### Zombified Villager
 
 *Every biome variant should work.*

@@ -117,9 +117,9 @@ probably fully supported.
 
 ***
 
-### Mob Mob Variants
+### More Mob Variants
 
-*Cat, Chicken, Cow, Skeleton, Spider, Wolf and Wolf Variants are automatically detected.*
+*Cat, Chicken, Cow, Skeleton, Spider, Wolf and Zombie Variants are automatically detected.*
 
 ***
 
