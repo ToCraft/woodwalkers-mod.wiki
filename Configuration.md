@@ -244,9 +244,17 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
+### entityBlacklistIsWhitelist
+
+**Default:** false
+
+*True - the entity blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#entity-blacklist-commands).*
+
+***
+
 ### playerUUIDBlacklist
 
-*Blacklist Players with their UUIDs, so they can't unlock shapes. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#blacklistwhitelist-commands).*
+*Blacklist Players with their UUIDs, so they can't unlock shapes. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#player-blacklistwhitelist-commands).*
 
 ***
 
@@ -254,7 +262,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*True - the blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#blacklistwhitelist-commands).*
+*True - the player blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#player-blacklistwhitelist-commands).*
 
 ***
 

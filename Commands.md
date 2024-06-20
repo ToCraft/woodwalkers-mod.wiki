@@ -88,6 +88,8 @@ way around.*
 
 *Whether the player blacklist/whitelist should prevent morphing.*
 
+***
+
 ## Entity Blacklist Commands
 
 `/walkers entityBlacklist`

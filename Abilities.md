@@ -24,11 +24,9 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
   "entity_types": [
     "minecraft:cow"
   ],
-  "traits": [
-    {
-      "type": "walkers:clear_effects"
-    }
-  ]
+  "ability": {
+    "type": "walkers:clear_effects"
+  }
 }
 ```
 
@@ -50,12 +48,10 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
   "entity_types": [
     "minecraft:creeper"
   ],
-  "traits": [
-    {
-      "type": "walkers:explosion",
-      "radius": 3.0
-    }
-  ]
+  "ability": {
+    "type": "walkers:explosion",
+    "radius": 3.0
+  }
 }
 ```
 
@@ -79,11 +75,9 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
   "entity_types": [
     "minecraft:creeper"
   ],
-  "traits": [
-    {
-      "type": "walkers:jump"
-    }
-  ]
+  "ability": {
+    "type": "walkers:jump"
+  }
 }
 ```
 
@@ -105,11 +99,9 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
   "entity_types": [
     "minecraft:creeper"
   ],
-  "traits": [
-    {
-      "type": "walkers:random_teleportation"
-    }
-  ]
+  "ability": {
+    "type": "walkers:random_teleportation"
+  }
 }
 ```
 
@@ -131,13 +123,11 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
   "entity_types": [
     "minecraft:mooshroom"
   ],
-  "traits": [
-    {
-      "type": "walkers:saturate",
-      "food_level": 6,
-      "saturation_level": 0.1
-    }
-  ]
+  "ability": {
+    "type": "walkers:saturate",
+    "food_level": 6,
+    "saturation_level": 0.1
+  }
 }
 ```
 
@@ -162,12 +152,9 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
   "entity_types": [
     "minecraft:ender_dragon"
   ],
-  "traits": [
-    {
-      "type": "walkers:shoot_dragon_fireball"
-
-    }
-  ]
+  "ability": {
+    "type": "walkers:shoot_dragon_fireball"
+  }
 }
 ```
 
@@ -190,14 +177,11 @@ for annoying your friends running across bridges in The Nether.*
   "entity_types": [
     "minecraft:ghast"
   ],
-  "traits": [
-    {
-      "type": "walkers:shoot_fireball",
-      "icon": "minecraft:fire_charge",
-      "is_large": false
-
-    }
-  ]
+  "ability": {
+    "type": "walkers:shoot_fireball",
+    "icon": "minecraft:fire_charge",
+    "is_large": false
+  }
 }
 ```
 
@@ -222,11 +206,9 @@ for annoying your friends running across bridges in The Nether.*
   "entity_types": [
     "minecraft:snow_golem"
   ],
-  "traits": [
-    {
-      "type": "walkers:shoot_snowball"
-    }
-  ]
+  "ability": {
+    "type": "walkers:shoot_snowball"
+  }
 }
 ```
 
@@ -248,11 +230,9 @@ for annoying your friends running across bridges in The Nether.*
   "entity_types": [
     "minecraft:enderman"
   ],
-  "traits": [
-    {
-      "type": "walkers:teleportation"
-    }
-  ]
+  "ability": {
+    "type": "walkers:teleportation"
+  }
 }
 ```
 
@@ -274,17 +254,15 @@ for annoying your friends running across bridges in The Nether.*
   "entity_types": [
     "minecraft:witch"
   ],
-  "traits": [
-    {
-      "type": "walkers:throw_potion",
-      "potions": [
-        "minecraft:harming",
-        "minecraft:poison",
-        "minecraft:slowness",
-        "minecraft:weakness"
-      ]
-    }
-  ]
+  "ability": {
+    "type": "walkers:throw_potion",
+    "potions": [
+      "minecraft:harming",
+      "minecraft:poison",
+      "minecraft:slowness",
+      "minecraft:weakness"
+    ]
+  }
 }
 ```
 
