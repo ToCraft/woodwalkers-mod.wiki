@@ -24,4 +24,4 @@ In this folder, you can create a JSON-file. I recommend naming it like `minecraf
 - `entity_tags`: A list of entity tags, where the traits should apply.
 - `traits`: The traits that should be applied to the entity types. The `type` specifies the exact trait. you might require additional parameters. Take a look at the [Traits](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits) for more details.
 
-<strong>Note: You do not need to specify `entity_types` and `entity_tags`.</strong>
+<strong>Note: You do not need to specify `entity_types` and `entity_tags`, one is enough.</strong>

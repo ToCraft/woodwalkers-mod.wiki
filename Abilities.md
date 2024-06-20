@@ -1,21 +1,315 @@
-Many mobs have some cool abilities, which are usable by pressing the "R" key. Some do damage, other simply allow you to eat grass!
+Many mobs have some cool abilities, which are usable by pressing the "R" key. Some do damage, other simply allow you to
+eat grass!
 
-To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entity IDs can be mapped to integers representing their ability cooldown in ticks.
+To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entity IDs can be mapped to integers
+representing their ability cooldown in ticks.
 
 ***
 
 ## Generic Abilities
 
-### BlazeAbility
-#### Default for: Blaze
+Those are Abilities, that can be [registered via Datapacks](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Abilities).
+
+### ClearEffectsAbility
 
 **Default Cooldown:** 1s
 
-*Shoots a [baby fireball](https://minecraft.wiki/w/Small_Fireball) in the direction you are looking at. Cook those Cows with style!*
+*Clear your effects like you drank a [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket#Usage)!*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:cow"
+  ],
+  "traits": [
+    {
+      "type": "walkers:clear_effects"
+    }
+  ]
+}
+```
+
+</details>
+
+***
+
+### ExplosionAbility
+
+**Default Cooldown:** 5s
+
+*Clear your effects like you drank a [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket#Usage)!*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:creeper"
+  ],
+  "traits": [
+    {
+      "type": "walkers:explosion",
+      "radius": 3.0
+    }
+  ]
+}
+```
+
+- `radius`: optional, default: `3.0`
+
+</details>
+
+***
+
+### JumpAbility
+
+**Default Cooldown:** 2s
+
+*Get [Jump Boost 1-3](https://minecraft.wiki/w/Jump_Boost) for half of the cooldown time.*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:creeper"
+  ],
+  "traits": [
+    {
+      "type": "walkers:jump"
+    }
+  ]
+}
+```
+
+</details>
+
+***
+
+### RandomTeleportationAbility
+
+**Default Cooldown:** 1s
+
+*Like the [TeleportationAbility](#TeleportationAbility), but your teleported to a random position near you.*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:creeper"
+  ],
+  "traits": [
+    {
+      "type": "walkers:random_teleportation"
+    }
+  ]
+}
+```
+
+</details>
+
+***
+
+### SaturateAbility
+
+**Default Cooldown:** 15s
+
+*Regenerate Hunger points.*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:mooshroom"
+  ],
+  "traits": [
+    {
+      "type": "walkers:saturate",
+      "food_level": 6,
+      "saturation_level": 0.1
+    }
+  ]
+}
+```
+
+- `food_level`: optional, default: 6
+- `saturation_level`: optional, default: 0.1
+
+</details>
+
+***
+
+### ShootDragonFireball
+
+**Default Cooldown:** 1s
+
+*Fire a [Dragon Fireball](https://minecraft.wiki/w/Ender_Dragon#Dragon_Fireball), which deals AOE damage.*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:ender_dragon"
+  ],
+  "traits": [
+    {
+      "type": "walkers:shoot_dragon_fireball"
+
+    }
+  ]
+}
+```
+
+</details>
+
+***
+
+### ShootFireballAbility
+
+**Default Cooldown:** 1s
+
+*Shoots a [Fire Charge](https://minecraft.wiki/w/Fireball) in your facing direction that goes boom on impact. Perfect
+for annoying your friends running across bridges in The Nether.*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:ghast"
+  ],
+  "traits": [
+    {
+      "type": "walkers:shoot_fireball",
+      "icon": "minecraft:fire_charge",
+      "is_large": false
+
+    }
+  ]
+}
+```
+
+- `icon`: optional, default: `minecraft:fire_charge`
+- `is_large`: required: whether the fireball should be large ([Ghast Fireball](https://minecraft.wiki/w/Ghast_fireball)) or small ([Blaze Fireball](https://minecraft.wiki/w/Small_Fireball)).
+
+</details>
+
+***
+
+### ShootSnowballAbility
+
+**Default Cooldown:** 0.5s
+
+*Shoot a barrage of [snowballs](https://minecraft.wiki/w/Snowball) at your enemy!*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:snow_golem"
+  ],
+  "traits": [
+    {
+      "type": "walkers:shoot_snowball"
+    }
+  ]
+}
+```
+
+</details>
+
+***
+
+### TeleportationAbility
+
+**Default Cooldown:** 5s
+
+*What did you think it would do? Click to teleport in the direction you're looking at.*
+
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:enderman"
+  ],
+  "traits": [
+    {
+      "type": "walkers:teleportation"
+    }
+  ]
+}
+```
+
+</details>
+
+***
+
+
+### ThrowPotionsAbility
+
+**Default Cooldown:** 10s
+
+*Throw a harmful potion at your foe or a healing potion at your friend!*
+<details>
+    <summary>Example Implementation <i>(Click to expand)</i></summary>
+
+```JSON
+{
+  "entity_types": [
+    "minecraft:witch"
+  ],
+  "traits": [
+    {
+      "type": "walkers:throw_potion",
+      "potions": [
+        "minecraft:harming",
+        "minecraft:poison",
+        "minecraft:slowness",
+        "minecraft:weakness"
+      ]
+    }
+  ]
+}
+```
+
+- `potions`: optional, default: [Potion of Harming](https://minecraft.wiki/w/Potion#Potion_of_Harming), [Potion of Poison](https://minecraft.wiki/w/Potion#Potion_of_Poison), [Potion of Slowness](https://minecraft.wiki/w/Potion#Potion_of_Slowness) & [Potion of Weakness](https://minecraft.wiki/w/Potion#Potion_of_Weakness).
+
+</details>
+
+***
+
+## Specific Abilities
+
+These Abilities can't be registered via Datapacks and can only be implemented by modder.
+
+### AngerAbility
+
+#### Default for: Neutral Mobs (e.g. Bee, Wolf)
+
+**Default Cooldown:** 1s
+
+*Turn your texture to angry and back again!*
 
 ***
 
 ### ChickenAbility
+
 #### Default for: Chicken
 
 **Default Cooldown:** 60s
@@ -24,54 +318,8 @@ To modify ability cooldowns, visit the `abilityCooldownMap` config option. Entit
 
 ***
 
-### CowAbility
-#### Default for: Cow
-
-**Default Cooldown:** 1s
-
-*Clear your effects like you drank a [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket#Usage)!*
-
-***
-
-### CreeperAbility
-#### Default for: Creeper
-
-**Default Cooldown:** 10s
-
-*Summons an explosion around yourself... don't worry, it doesn't kill you, and blocks won't break. Just don't use it around pets.*
-
-***
-
-### EnderDragonAbility
-#### Default for: Ender Dragon
-
-**Default Cooldown:** 20s
-
-*Fire a [Dragon Fireball](https://minecraft.wiki/w/Ender_Dragon#Dragon_Fireball), which deals AOE damage.*
-
-Note: By default, it's not possible to unlock the Ender Dragon. This can be changed at [shapeblacklist in the config-file](https://github.com/ToCraft/woodwalkers-mod/wiki/Configuration#shapeblacklist).
-
-***
-
-### EndermanAbility
-#### Default for: Enderman
-
-**Default Cooldown:** 10s
-
-*What did you think it would do? Click to teleport in the direction you're looking at.*
-
-***
-
-### EndermiteAbility
-#### Default for: Endermite
-
-**Default Cooldown:** 1s
-
-*Like the Enderman, but your teleported to a random position near you.*
-
-***
-
 ### EvokerAbility
+
 #### Default for: Evoker
 
 **Default Cooldown:** 0.5s
@@ -80,25 +328,18 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### GhastAbility
-#### Default for: Ghast
+### GrassEaterAbility
 
-**Default Cooldown:** 5s
+#### Default for: None
 
-*Shoots a [Fire Charge](https://minecraft.wiki/w/Fireball) in your facing direction that goes boom on impact. Perfect for annoying your friends running across bridges in The Nether.*
+**Default Cooldown:** 1s
 
-***
-
-### HorseAbility
-#### Default for: Horse (and similar)
-
-**Default Cooldown:** 2s
-
-*Get [Jump Boost 1-3](https://minecraft.wiki/w/Jump_Boost) for half of the cooldown time.*
+*You can eat the grass block below you while looking at it.*
 
 ***
 
 ### LlamaAbility
+
 #### Default for: Llama
 
 **Default Cooldown:** 1s
@@ -107,16 +348,8 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### MushroomCowAbility
-#### Default for: Mushroom Cow
-
-**Default Cooldown:** 15s
-
-*Regenerate 6 Hunger points.*
-
-***
-
 ### PufferfishAbility
+
 #### Default for: Pufferfish
 
 **Default Cooldown:** 1s
@@ -125,7 +358,28 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
+### RabbitAbility
+
+#### Default for: Rabbit
+
+**Default Cooldown:** 2s
+
+*Eat [Carrots](https://minecraft.wiki/w/Carrot) on fields like Rabbits do!*
+
+***
+
+### RaidAbility
+
+#### Default for: `minecraft:raiders`
+
+**Default Cooldown:** 120s
+
+*Start a raid yourself!*
+
+***
+
 ### SheepAbility
+
 #### Default for: Sheep
 
 **Default Cooldown:** 1s
@@ -135,6 +389,7 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 ***
 
 ### ShulkerAbility
+
 #### Default for: Shulker
 
 **Default Cooldown:** 4s
@@ -144,24 +399,28 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 ***
 
 ### SnifferAbility
+
 #### Default for: Sniffer
 
 **Default Cooldown:** 8min
 
-*Sniff until you find a [torchflower seeds](https://minecraft.wiki/w/Torchflower_Seeds) or a [pitcher pod](https://minecraft.wiki/w/Pitcher_Pod). You get a 50-50 chance for Success. Stand on a [supported block](https://minecraft.wiki/w/Sniffer#Behavior).*
+*Sniff until you find a [torchflower seeds](https://minecraft.wiki/w/Torchflower_Seeds) or
+a [pitcher pod](https://minecraft.wiki/w/Pitcher_Pod). You get a 50-50 chance for Success. Stand on
+a [supported block](https://minecraft.wiki/w/Sniffer#Behavior).*
 
 ***
 
-### SnowGolemAbility
-#### Default for: Snow Golem
+### TurtleAbility
 
-**Default Cooldown:** 0.5s
+#### Default for: Turtle
 
-*Shoot a barrage of [snowballs](https://minecraft.wiki/w/Snowball) at your enemy!*
+**Default Cooldown:** 300s
 
+*Place [Turtle Eggs](https://minecraft.wiki/w/Turtle_Egg) on land!*
 ***
 
 ### WardenAbility
+
 #### Default for: Warden
 
 **Default Cooldown:** 10s
@@ -170,50 +429,13 @@ Note: By default, it's not possible to unlock the Ender Dragon. This can be chan
 
 ***
 
-### WitchAbility
-#### Default for: Witch
-
-**Default Cooldown:** 10s
-
-*Throw a harmful potion at your foe! Possible potions are: [Potion of Harming](https://minecraft.wiki/w/Potion#Potion_of_Harming), [Potion of Poison](https://minecraft.wiki/w/Potion#Potion_of_Poison), [Potion of Slowness](https://minecraft.wiki/w/Potion#Potion_of_Slowness) & [Potion of Weakness](https://minecraft.wiki/w/Potion#Potion_of_Weakness)*
-
-***
-
 ### WitherAbility
+
 #### Default for: Wither
 
 **Default Cooldown:** 10s
 
 *Fire a non-destructive Wither Skull that deals massive damage to foes.*
 
-Note: By default, it's not possible to unlock the Ender Dragon. This can be changed at [shapeblacklist in the config-file](https://github.com/ToCraft/woodwalkers-mod/wiki/Configuration#shapeblacklist).
-
-***
-
-## Specific Abilities
-
-### AngerAbility
-#### Default for: Neutral Mobs (e.g. Bee, Wolf)
-
-**Default Cooldown:** 1s
-
-*Turn your texture to  angry and back again!*
-
-***
-
-### GrassEaterAbility
-#### Default for: None
-
-**Default Cooldown:** 1s
-
-*You can eat the grass block below you while looking at it.*
-
-***
-
-### RaidAbility
-#### Default for: `minecraft:raiders`
-
-**Default Cooldown:** 120s
-
-*Start a raid yourself!*
-
+Note: By default, it's not possible to unlock the Ender Dragon. This can be changed
+at [shapeblacklist in the config-file](https://github.com/ToCraft/woodwalkers-mod/wiki/Configuration#shapeblacklist).

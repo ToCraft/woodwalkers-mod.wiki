@@ -24,6 +24,8 @@ This disables the hunger. To heal, players must deal damage.
 
 </details>
 
+***
+
 ### AquaticTrait
 
 Most mobs with this trait can swim faster and breath underwater.
@@ -51,8 +53,8 @@ Most mobs with this trait can swim faster and breath underwater.
 }
 ```
 
-`isAquatic`: optional, default: true. If a mob is aquatic, it can breathe underwater and swim faster
-`isLand`: optional, default: false. If a mob is a land mob, it can breathe at land.
+- `isAquatic`: optional, default: true. If a mob is aquatic, it can breathe underwater and swim faster
+- `isLand`: optional, default: false. If a mob is a land mob, it can breathe at land.
 
 </details>
 
