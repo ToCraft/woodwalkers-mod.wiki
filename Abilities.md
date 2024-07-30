@@ -1,3 +1,6 @@
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 Many mobs have some cool abilities, which are usable by pressing the "R" key. Some do damage, other simply allow you to
 eat grass!
 

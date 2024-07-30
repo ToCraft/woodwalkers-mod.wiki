@@ -1,3 +1,6 @@
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 Traits are buffs and debuffs that a mob can implicit.
 
 ***

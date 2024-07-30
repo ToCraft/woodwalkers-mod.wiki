@@ -1,3 +1,6 @@
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 You can blacklist entities, so players can't morph into them anymore.
 
 Create the following JSON-File:

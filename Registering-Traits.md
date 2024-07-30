@@ -1,3 +1,6 @@
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 As of Woodwalkers 4, you can register traits per entity type yourself via datapacks!
 
 `data\<your_namespace>\walkers\traits`

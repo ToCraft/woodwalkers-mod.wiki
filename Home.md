@@ -1,3 +1,6 @@
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 Welcome to the woodwalkers-mod wiki!
 
 This wiki explains some stuff about my woodwalkers-mod (also called 'walkers').

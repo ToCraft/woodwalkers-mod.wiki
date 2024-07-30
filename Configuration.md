@@ -1,3 +1,6 @@
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 This explains the config-file, saved as `config/walkers.json`.
 
 ***
