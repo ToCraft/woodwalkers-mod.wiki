@@ -1,4 +1,5 @@
-0. this unordered seed list will be replaced by toc as unordered list
+# Home
+1. this unordered seed list will be replaced by toc as unordered list
 {:toc}
 
 Welcome to the woodwalkers-mod wiki!

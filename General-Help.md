@@ -1,4 +1,5 @@
-0. this unordered seed list will be replaced by toc as unordered list
+# General Help
+1. this unordered seed list will be replaced by toc as unordered list
 {:toc}
 
 Welcome to Woodwalkers, based on Identity by Draylar, written by To_Craft.

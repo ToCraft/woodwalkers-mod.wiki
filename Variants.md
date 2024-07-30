@@ -1,4 +1,5 @@
-0. this unordered seed list will be replaced by toc as unordered list
+# Variants
+1. this unordered seed list will be replaced by toc as unordered list
 {:toc}
 
 Here are all Mobs with variants, that are currently supported, listed. If you unlock a mob variant, which is not unlocked, you'll simply use the default variant.
