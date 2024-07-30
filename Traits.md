@@ -6,10 +6,10 @@ Traits are buffs and debuffs that a mob can implicit.
 
 This disables the hunger. To heal, players must deal damage.
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:turtle"
@@ -35,10 +35,10 @@ Most mobs with this trait can swim faster and breath underwater.
 - <img src="https://minecraft.wiki/images/Heart_of_the_Sea_JE1_BE2.png" alt="drawing" width="64"/> - water mobs
 - <img src="https://minecraft.wiki/images/Water_Breathing_JE2_BE2.png" alt="drawing" width="64"/> - "water & land" mobs
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:turtle"
@@ -68,10 +68,10 @@ e.g. Zombies burn in daylight
 
 <img src="https://minecraft.wiki/images/Fire_1_%28texture%29_JE2-a2.gif" alt="drawing" width="64"/>
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:zombie"
@@ -95,10 +95,10 @@ e.g. Zombies burn in daylight
 
 e.g. Raiders can't interact with villagers
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:raider"
@@ -130,10 +130,10 @@ e.g. Raiders can't interact with villagers
 
 Disable the swimming mechanism.
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:iron_golem"
@@ -158,10 +158,10 @@ Climb blocks like spiders!
 
 <img src="https://minecraft.wiki/images/Invicon_Vines.png" alt="drawing" width="64"/>
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:spider"
@@ -193,10 +193,10 @@ Climb blocks like spiders!
 ## FearedTrait
 
 Make mobs run away from you (like Skeletons run from Wolves).
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:wolf"
@@ -231,10 +231,10 @@ Fly like bats!
 
 <img src="https://minecraft.wiki/images/Invicon_Elytra.png" alt="drawing" width="64"/>
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:bat"
@@ -259,10 +259,10 @@ Fly like bats!
 
 Only recommended for mobs which also have a humanoid model. This scales the hitbox according to the model.
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:zombie"
@@ -283,10 +283,10 @@ Only recommended for mobs which also have a humanoid model. This scales the hitb
 
 This instant kills you if you get damage with a specific message.
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:turtle"
@@ -314,10 +314,10 @@ Probably the most used trait. This applies a mob effect on the player or nearby 
 
 *The icon equals the effect icon.*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:dolphin"
@@ -360,10 +360,10 @@ Probably the most used trait. This applies a mob effect on the player or nearby 
 
 Sleep on the day, wake up at night.
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:dolphin"
@@ -386,10 +386,10 @@ This allows you to fly through blocks (or fall, if you don't have [flying](#Flyi
 
 <img src="https://minecraft.wiki/images/thumb/Eye_of_Ender_JE2_BE2.png/150px-Eye_of_Ender_JE2_BE2.png" alt="drawing" width="64"/>
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:vex"
@@ -410,10 +410,10 @@ This allows you to fly through blocks (or fall, if you don't have [flying](#Flyi
 
 Make mobs hunt you (e.g. wolves hunt you if you're morphed as skeleton).
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:skeleton"
@@ -448,10 +448,10 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
 
 <img src="https://minecraft.wiki/images/Iron_Sword_JE2_BE2.png" alt="drawing" width="64"/>
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:wolf"
@@ -483,10 +483,10 @@ Calls Reinforcements if you're hurt (e.g. wolves attack the zombie that just hur
 
 Ride mobs that are normally not rideable (e.g. you can ride spiders as a skeleton).
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:skeleton"
@@ -520,10 +520,10 @@ You get slow falling unless you crouch.
 
 <img src="https://minecraft.wiki/images/Slow_Falling_JE1_BE1.png" alt="drawing" width="64"/>
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:chicken"
@@ -548,10 +548,10 @@ You get slow falling unless you crouch.
 
 <img src="https://minecraft.wiki/images/thumb/Oak_Boat_JE4_BE2.png/150px-Oak_Boat_JE4_BE2.png" alt="drawing" width="64"/>
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:strider"
@@ -575,10 +575,10 @@ You get slow falling unless you crouch.
 
 Hurt the player if it's to warm or to cold.
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:snow_golem"
@@ -603,10 +603,10 @@ Hurt the player if it's to warm or to cold.
 
 These mobs can't drown but don't regain air underwater.
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:snow_golem"
@@ -631,10 +631,10 @@ The player can walk on [powder snow](https://minecraft.wiki/w/Powder_Snow) with 
 
 <img src="https://minecraft.wiki/images/thumb/Snowball_JE3_BE3.png/150px-Snowball_JE3_BE3.png" alt="drawing" width="64"/>
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:rabbit"

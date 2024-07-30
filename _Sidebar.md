@@ -1,40 +1,34 @@
-# General
-
-[Home](https://github.com/ToCraft/woodwalkers-mod/wiki/Home)
-
-[Getting Started](https://github.com/ToCraft/woodwalkers-mod/wiki/Getting-Started)
-
-[General Help](https://github.com/ToCraft/woodwalkers-mod/wiki/General%20Help)
-
-[Mod Compatibility List](https://github.com/ToCraft/woodwalkers-mod/wiki/Mod-Compatibility-List)
-
----
+## General
+* [Home]
+* [Getting Started]
+* [General Help]
+* [Mod Compatibility List]
 
 ## Mob Related
-
-[Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities)
-
-[Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Variants)
-
-[Traits](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits)
-
----
+* [Abilities]
+* [Variants]
+* [Traits]
 
 ## Admin / Operators
-
-[Commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands)
-
-[Configuration](https://github.com/ToCraft/woodwalkers-mod/wiki/Configuration)
-
----
+* [Commands]
+* [Configuration]
 
 ## Datapack Guides
+* [Register Traits]
+* [Register Abilities]
+* [Register Variants]
+* [Entity Blacklist]
 
-[Register Traits](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Traits)
-
-[Register Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Abilities)
-
-[Register Variants](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Variants)
-
-[Entity Blacklist](https://github.com/ToCraft/woodwalkers-mod/wiki/Entity%20Blacklist)
-
+[Home]: Home
+[Getting Started]: Getting-Started
+[General Help]: General-Help
+[Mod Compatibility List]: Mod-Compatibility-List
+[Abilities]: Abilities
+[Variants]: Variants
+[Traits]: Traits
+[Commands]: Commands
+[Configuration]: Configuration
+[Register Traits]: Registering-Traits
+[Register Abilities]: Registering-Abilities
+[Register Variants]: Registering-Variants
+[Entity Blacklist]: Entity-Blacklist

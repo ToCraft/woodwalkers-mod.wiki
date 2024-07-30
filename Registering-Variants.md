@@ -8,7 +8,7 @@ In this folder, you can create a JSON-file. I recommend naming it like `minecraf
 
 Here's an example for a Variant, which is based on another mob (e.g. you have a subclass of the sheep and want to apply sheep variants to it, too).
 
-```JSON
+```json
 {
   "entity_type": "modid:wolf",
   "parent": "minecraft:wolf"
@@ -19,7 +19,7 @@ Here's an example for a Variant, which is based on another mob (e.g. you have a 
 
 There are also ways to add it via classes, though it's not recommended:
 
-```JSON
+```json
 {
   "entity_type": "modid:llama",
   "type_provider_class": "tocraft.walkers.impl.variant.LlamaTypeProvider"
@@ -34,7 +34,7 @@ Now, let's get to registering *custom* Variants.
 
 ## General File Structure
 
-```JSON
+```json
 {
   "entity_type": "minecraft:sheep",
   "required_mod": "some_modid",
@@ -78,7 +78,7 @@ Now, let's get to registering *custom* Variants.
 
 Since it's getting more complicated from now on, we'll take a look at a simple example:
 
-```JSON
+```json
 {
   "entity_type": "minecraft:snow_golem",
   "type_provider": {
@@ -99,7 +99,7 @@ True is a variant id of `1` and False a variant id of `0`.
 
 This is still simple since most things are automatically detected.
 
-```JSON
+```json
 {
   "entity_type": "minecraft:sheep",
   "type_provider": {
@@ -120,7 +120,7 @@ You need to specify `range` so you have a range of possible Integer values for y
 
 Now it's getting a bit more advanced.
 
-```JSON
+```json
 {
   "entity_type": "minecraft:sheep",
   "type_provider": {
@@ -151,7 +151,7 @@ Now, we'll have a look at the keys again.
 
 If you've understood the above code, you'll find your way around this, too.
 
-```JSON
+```json
 {
   "entity_type": "minecraft:sheep",
   "type_provider": {
@@ -189,7 +189,7 @@ Note that it's important to specify parameters with multiple nbt tags. Every `je
 As of Walkers 4.4, there is a new option to register variants.
 So, previously, we created a file looking like this:
 
-```JSON
+```json
 {
   "entity_type": "minecraft:snow_golem",
   "type_provider": {
@@ -205,7 +205,7 @@ So, previously, we created a file looking like this:
 ```
 
 Now, we can simplify those scripts. Here's an example (I've stripped it to 6 colors instead of 16):
-```JSON
+```json
 {
   "entity_type": "minecraft:sheep",
   "type_provider": {
@@ -237,7 +237,7 @@ Now, we can simplify those scripts. Here's an example (I've stripped it to 6 col
 
 You'll notice the new `variants` key and that the NBT is registered completely different. This allows datapack creators to register the NBT to the Variant, so it's easier to understand how the mod works.
 Of course it's also possible with multiple NBT Keys:
-```JSON
+```json
 {
   "entity_type": "minecraft:bee",
   "type_provider": {
@@ -266,7 +266,7 @@ Of course it's also possible with multiple NBT Keys:
 ```
 
 Using a StringTag, the script would look like this:
-```JSON
+```json
 {
   "entity_type": "namespace:entity",
   "type_provider": {
@@ -294,7 +294,7 @@ Again, you'll notice that the NBT Tags don't have to be in every variant. Only t
 
 If you like to specify a name for your Variant you can do so with the following:
 
-```JSON
+```json
 {
   "entity_type": "minecraft:snow_golem",
   "type_provider": {
@@ -317,7 +317,7 @@ You can name the language keys whatever you want, though I recommend the layout 
 
 Once you specified them, you also need to add them to a language file.
 For example I added this entry to the `en_us.json`:
-```JSON
+```json
 {
   "walkers.variants.minecraft.snow_golem.0": "Headless %s"
 }

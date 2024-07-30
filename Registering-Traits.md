@@ -4,7 +4,7 @@ As of Woodwalkers 4, you can register traits per entity type yourself via datapa
 
 In this folder, you can create a JSON-file. I recommend naming it like `minecraft_wolf.json` if you're registering a Trait for the `minecraft:wolf` or `flying.json` if you're registering e.g. the [FlyingTrait](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits#FlyingTrait) for multiple mobs.
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:wolf"

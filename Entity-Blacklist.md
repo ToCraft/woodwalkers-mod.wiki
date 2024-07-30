@@ -7,7 +7,7 @@ Ensure you don't use `walkers` as namespace!
 
 In this JSON-File, place the following text:
 
-```JSON
+```json
 {
   "entity_types": [
     "modid:mob",

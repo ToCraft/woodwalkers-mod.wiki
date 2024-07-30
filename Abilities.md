@@ -16,10 +16,10 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
 
 *Clear your effects like you drank a [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket#Usage)!*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:cow"
@@ -40,10 +40,10 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
 
 *Clear your effects like you drank a [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket#Usage)!*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:creeper"
@@ -67,10 +67,10 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
 
 *Get [Jump Boost 1-3](https://minecraft.wiki/w/Jump_Boost) for half of the cooldown time.*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:creeper"
@@ -91,10 +91,10 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
 
 *Like the [TeleportationAbility](#TeleportationAbility), but your teleported to a random position near you.*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:creeper"
@@ -115,10 +115,10 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
 
 *Regenerate Hunger points.*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:mooshroom"
@@ -144,10 +144,10 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
 
 *Fire a [Dragon Fireball](https://minecraft.wiki/w/Ender_Dragon#Dragon_Fireball), which deals AOE damage.*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:ender_dragon"
@@ -169,10 +169,10 @@ Those are Abilities, that can be [registered via Datapacks](https://github.com/T
 *Shoots a [Fire Charge](https://minecraft.wiki/w/Fireball) in your facing direction that goes boom on impact. Perfect
 for annoying your friends running across bridges in The Nether.*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:ghast"
@@ -198,10 +198,10 @@ for annoying your friends running across bridges in The Nether.*
 
 *Shoot a barrage of [snowballs](https://minecraft.wiki/w/Snowball) at your enemy!*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:snow_golem"
@@ -222,10 +222,10 @@ for annoying your friends running across bridges in The Nether.*
 
 *What did you think it would do? Click to teleport in the direction you're looking at.*
 
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:enderman"
@@ -246,10 +246,10 @@ for annoying your friends running across bridges in The Nether.*
 **Default Cooldown:** 10s
 
 *Throw a harmful potion at your foe or a healing potion at your friend!*
-<details>
-    <summary>Example Implementation <i>(Click to expand)</i></summary>
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
 
-```JSON
+```json
 {
   "entity_types": [
     "minecraft:witch"
