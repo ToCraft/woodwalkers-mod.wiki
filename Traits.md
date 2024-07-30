@@ -216,8 +216,7 @@ Make mobs run away from you (like Skeletons run from Wolves).
 ```
 
 - `fearful`: optional if `fearful_tags` is present, the list of mobs which run away.
--
-    - `fearful_tags`: optional if `fearful` is present, the list of entity tags which run away.
+- `fearful_tags`: optional if `fearful` is present, the list of entity tags which run away.
 
 </details>
 
