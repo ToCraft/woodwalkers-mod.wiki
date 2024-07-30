@@ -54,7 +54,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*If false, this disables the [PreyTrait](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits#PreyTrait).*
+*If false, this disables the [PreyTrait](Traits#PreyTrait).*
 
 ***
 
@@ -62,7 +62,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*If false, the [PreyTrait](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits#PreyTrait) doesn't cause owned hunter (e.g. tamed wolves) to hunt the player.*
+*If false, the [PreyTrait](Traits#PreyTrait) doesn't cause owned hunter (e.g. tamed wolves) to hunt the player.*
 
 ***
 
@@ -228,7 +228,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ### abilityCooldownMap
 
-*Configure the Cooldown for the abilities of specified mobs. Take a look at [Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities)*
+*Configure the Cooldown for the abilities of specified mobs. Take a look at [Abilities](Abilities)*
 
 ***
 
@@ -248,13 +248,13 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*True - the entity blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#entity-blacklist-commands).*
+*True - the entity blacklist will be treated as a whitelist. This can be modified via [commands](Commands#entity-blacklist-commands).*
 
 ***
 
 ### playerUUIDBlacklist
 
-*Blacklist Players with their UUIDs, so they can't unlock shapes. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#player-blacklistwhitelist-commands).*
+*Blacklist Players with their UUIDs, so they can't unlock shapes. This can be modified via [commands](Commands#player-blacklistwhitelist-commands).*
 
 ***
 
@@ -262,7 +262,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*True - the player blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#player-blacklistwhitelist-commands).*
+*True - the player blacklist will be treated as a whitelist. This can be modified via [commands](Commands#player-blacklistwhitelist-commands).*
 
 ***
 

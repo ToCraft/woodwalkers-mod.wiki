@@ -8,7 +8,7 @@ representing their ability cooldown in ticks.
 
 ## Generic Abilities
 
-Those are Abilities, that can be [registered via Datapacks](https://github.com/ToCraft/woodwalkers-mod/wiki/Registering%20Abilities).
+Those are Abilities, that can be [registered via Datapacks](Registering%20Abilities).
 
 ### ClearEffectsAbility
 
@@ -416,4 +416,4 @@ a [supported block](https://minecraft.wiki/w/Sniffer#Behavior).*
 *Fire a non-destructive Wither Skull that deals massive damage to foes.*
 
 Note: By default, it's not possible to unlock the Ender Dragon. This can be changed
-at [shapeblacklist in the config-file](https://github.com/ToCraft/woodwalkers-mod/wiki/Configuration#shapeblacklist).
+at [shapeblacklist in the config-file](Configuration#shapeblacklist).

@@ -7,7 +7,7 @@ Reach out to the [Woodwalkers GitHub repository](https://github.com/ToCraft/wood
 ### Using Abilities
 To use a mob's ability, press the R key.
 A cooldown indicator will appear in the bottom-right of the screen to show you when the ability can be used again.
-For a full list of abilities, visit [Abilities in the wiki](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities).
+For a full list of abilities, visit [Abilities in the wiki](Abilities).
 
 ### Configuring Woodwalkers
 Visit the config file at `/config/walkers.json` to control all elements of the mod.

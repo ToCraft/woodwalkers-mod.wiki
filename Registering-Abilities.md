@@ -2,7 +2,7 @@ As of Woodwalkers 4.6, you can register abilities per entity type yourself via d
 
 `data\<your_namespace>\walkers\abilities`
 
-In this folder, you can create a JSON-file. I recommend naming it like `minecraft_wolf.json` if you're registering an Ability for the `minecraft:wolf` or `explosion.json`, if you're registering e.g. the [ExplosionAbility](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities#ExplosionAbility) for multiple mobs.
+In this folder, you can create a JSON-file. I recommend naming it like `minecraft_wolf.json` if you're registering an Ability for the `minecraft:wolf` or `explosion.json`, if you're registering e.g. the [ExplosionAbility](Abilities#ExplosionAbility) for multiple mobs.
 
 ```json
 {
@@ -20,6 +20,6 @@ In this folder, you can create a JSON-file. I recommend naming it like `minecraf
 
 - `entity_types`: A list of entity types, the specified ability should apply to.
 - `entity_tags`: A list of entity tags, where the ability should apply to.
-- `ability`: The ability that should be applied. The `type` specifies the exact ability. you might require additional parameters. Take a look at the [Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities) for more details.
+- `ability`: The ability that should be applied. The `type` specifies the exact ability. you might require additional parameters. Take a look at the [Abilities](Abilities) for more details.
 
 <strong>Note: You do not need to specify `entity_types` and `entity_tags`, one is enough.</strong>
