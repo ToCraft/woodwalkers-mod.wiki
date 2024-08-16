@@ -13,6 +13,9 @@ To use a mob's ability, press the R key.
 A cooldown indicator will appear in the bottom-right of the screen to show you when the ability can be used again.
 For a full list of abilities, visit [Abilities in the wiki](Abilities).
 
+### Using the Variants Menu
+Open the Variants Menu by pressing "V". You can scroll through it with your scroll-wheel. Accept the outlined variant by pressing "V" again.
+
 ### Configuring Woodwalkers
 Visit the config file at `/config/walkers.json` to control all elements of the mod.
 
