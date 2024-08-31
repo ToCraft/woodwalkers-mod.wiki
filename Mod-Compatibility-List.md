@@ -1,3 +1,7 @@
+# Mod Compatibility List
+1. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 All officially compatible mods are listed below and how widely they are supported. If there is no comment, they are
 probably fully supported.
 
