@@ -1,7 +1,3 @@
-# Registering Variants
-1. this unordered seed list will be replaced by toc as unordered list
- {:toc}
-
 Alright, so here is your default path for the variants:
 
 `data\<your_namespace>\walkers\variants`
