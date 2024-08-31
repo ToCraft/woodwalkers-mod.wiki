@@ -16,7 +16,7 @@ This disables the hunger. To heal, players must deal damage.
 ```json
 {
   "entity_types": [
-    "minecraft:turtle"
+    "minecraft:zombie"
   ],
   "traits": [
     {
@@ -104,7 +104,7 @@ e.g. Raiders can't interact with villagers
 
 ```json
 {
-  "entity_types": [
+  "entity_tags": [
     "minecraft:raider"
   ],
   "traits": [
@@ -303,7 +303,7 @@ This instant kills you if you get damage with a specific message.
 }
 ```
 
-- `damage_type`: required, the damage type that instant kills you.
+- `msgId`: required, the id of the message that will be send when the player dies (used to compare the damage types)
 
 </details>
 
