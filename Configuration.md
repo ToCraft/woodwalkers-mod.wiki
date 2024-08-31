@@ -22,19 +22,19 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
-### playerCanTriggerHostiles
-
-**Default:** true
-
-*If true, the player can cause hostiles to attack via right-clicking.*
-
-***
-
 ### shapesEquipArmor
 
 **Default:** true
 
 *Whether shapes equip the armor (chestplate, leggings, elytra) worn by the underlying player.*
+
+***
+
+### playerCanTriggerHostiles
+
+**Default:** true
+
+*If true, the player can cause hostiles to attack via right-clicking.*
 
 ***
 
@@ -150,19 +150,27 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
-### scalingAttackDamage
+### scalingAmor
 
 **Default:** true
 
-*Whether Shapes modify your attack damage value based on their attack damage value.*
+*Whether the player should have the same default amor values as the mob.*
 
 ***
 
-### maxAttackDamage
+### maxAmor
 
-**Default:** 4.0
+**Default:** 30
 
-*The maximum value of scaling attack damage. Useful for not giving players 300 ATK when they turn into a boss.*
+*The maximum value of default amor. Useful for not having players who can't take damage.*
+
+***
+
+### maxAmorToughness
+
+**Default:** 30
+
+*The maximum value of default amor toughness. Useful for not having players who can't take damage.*
 
 ***
 
@@ -233,6 +241,13 @@ This explains the config-file, saved as `config/walkers.json`.
 ### abilityCooldownMap
 
 *Configure the Cooldown for the abilities of specified mobs. Take a look at [Abilities](Abilities)*
+
+***
+
+
+### multiVectorVariants
+
+*0 - none, 1 - completely random, 2 - biome based*
 
 ***
 
