@@ -18,19 +18,19 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
-### playerCanTriggerHostiles
-
-**Default:** true
-
-*If true, the player can cause hostiles to attack via right-clicking.*
-
-***
-
 ### shapesEquipArmor
 
 **Default:** true
 
 *Whether shapes equip the armor (chestplate, leggings, elytra) worn by the underlying player.*
+
+***
+
+### playerCanTriggerHostiles
+
+**Default:** true
+
+*If true, the player can cause hostiles to attack via right-clicking.*
 
 ***
 
@@ -54,7 +54,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** true
 
-*If false, this disables the [PreyTrait](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits#PreyTrait).*
+*If false, this disables the [PreyTrait](Traits#PreyTrait).*
 
 ***
 
@@ -62,7 +62,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*If false, the [PreyTrait](https://github.com/ToCraft/woodwalkers-mod/wiki/Traits#PreyTrait) doesn't cause owned hunter (e.g. tamed wolves) to hunt the player.*
+*If false, the [PreyTrait](Traits#PreyTrait) doesn't cause owned hunter (e.g. tamed wolves) to hunt the player.*
 
 ***
 
@@ -146,19 +146,27 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
-### scalingAttackDamage
+### scalingAmor
 
 **Default:** true
 
-*Whether Shapes modify your attack damage value based on their attack damage value.*
+*Whether the player should have the same default amor values as the mob.*
 
 ***
 
-### maxAttackDamage
+### maxAmor
 
-**Default:** 4.0
+**Default:** 30
 
-*The maximum value of scaling attack damage. Useful for not giving players 300 ATK when they turn into a boss.*
+*The maximum value of default amor. Useful for not having players who can't take damage.*
+
+***
+
+### maxAmorToughness
+
+**Default:** 30
+
+*The maximum value of default amor toughness. Useful for not having players who can't take damage.*
 
 ***
 
@@ -228,7 +236,14 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ### abilityCooldownMap
 
-*Configure the Cooldown for the abilities of specified mobs. Take a look at [Abilities](https://github.com/ToCraft/woodwalkers-mod/wiki/Abilities)*
+*Configure the Cooldown for the abilities of specified mobs. Take a look at [Abilities](Abilities)*
+
+***
+
+
+### multiVectorVariants
+
+*0 - none, 1 - completely random, 2 - biome based*
 
 ***
 
@@ -248,13 +263,13 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*True - the entity blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#entity-blacklist-commands).*
+*True - the entity blacklist will be treated as a whitelist. This can be modified via [commands](Commands#entity-blacklist-commands).*
 
 ***
 
 ### playerUUIDBlacklist
 
-*Blacklist Players with their UUIDs, so they can't unlock shapes. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#player-blacklistwhitelist-commands).*
+*Blacklist Players with their UUIDs, so they can't unlock shapes. This can be modified via [commands](Commands#player-blacklistwhitelist-commands).*
 
 ***
 
@@ -262,7 +277,7 @@ This explains the config-file, saved as `config/walkers.json`.
 
 **Default:** false
 
-*True - the player blacklist will be treated as a whitelist. This can be modified via [commands](https://github.com/ToCraft/woodwalkers-mod/wiki/Commands#player-blacklistwhitelist-commands).*
+*True - the player blacklist will be treated as a whitelist. This can be modified via [commands](Commands#player-blacklistwhitelist-commands).*
 
 ***
 
