@@ -34,6 +34,34 @@ Those are Abilities, that can be [registered via Datapacks](Registering%20Abilit
 
 ***
 
+### GetItemAbility
+
+**Default Cooldown:** 30s
+
+Obtain any item just using your Ability!
+
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
+
+```json
+{
+  "entity_types": [
+    "minecraft:creeper"
+  ],
+  "ability": {
+    "type": "walkers:explosion",
+    "amount": 4
+  }
+}
+```
+
+- `item`: required, the id of the item the player obtains
+- `amount`: optional, default: 1
+
+</details>
+
+***
+
 ### ExplosionAbility
 
 **Default Cooldown:** 5s
