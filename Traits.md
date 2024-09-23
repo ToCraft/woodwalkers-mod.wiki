@@ -282,6 +282,33 @@ Only recommended for mobs which also have a humanoid model. This scales the hitb
 
 ***
 
+## ImmunityTrait
+
+Suppresses mob effects.
+
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
+
+```json
+{
+  "entity_types": [
+    "minecraft:wither_skeleton"
+  ],
+  "traits": [
+    {
+      "type": "walkers:immunity",
+      "effect": "minecraft:wither"
+    }
+  ]
+}
+```
+
+- `effect`: required, the id of mob effect that should be suppressed
+
+</details>
+
+***
+
 ## InstantDieOnDamageMsgTrait
 
 This instant kills you if you get damage with a specific message.
