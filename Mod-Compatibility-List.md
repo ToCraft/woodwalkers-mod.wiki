@@ -53,6 +53,12 @@ probably fully supported.
 
 ***
 
+### Exotic Birds
+
+*Flying creatures are added.*
+
+***
+
 ### Friends and Foes
 
 ***
