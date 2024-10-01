@@ -43,6 +43,12 @@ probably fully supported.
 
 ***
 
+### Craziness Awakened
+
+*Flying creatures are added.*
+
+***
+
 ### Dragon Mounts: Legacy
 
 *Dragons are blacklisted to prevent crashes*
