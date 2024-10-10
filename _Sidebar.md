@@ -3,6 +3,7 @@
 * [Getting Started]
 * [General Help]
 * [Mod Compatibility List]
+* [Start Coding]
 
 ## Mob Related
 * [Abilities]
@@ -23,6 +24,7 @@
 [Getting Started]: Getting-Started
 [General Help]: General-Help
 [Mod Compatibility List]: Mod-Compatibility-List
+[Start Coding]: Start-Coding
 [Abilities]: Abilities
 [Variants]: Variants
 [Traits]: Traits
