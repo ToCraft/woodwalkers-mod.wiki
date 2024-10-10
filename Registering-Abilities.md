@@ -1,5 +1,3 @@
-# Registering Abilities
-
 As of Woodwalkers 4.6, you can register abilities per entity type yourself via datapacks!
 
 `data\<your_namespace>\walkers\abilities`

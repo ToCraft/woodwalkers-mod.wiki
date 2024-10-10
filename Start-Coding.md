@@ -1,5 +1,3 @@
-# Start Coding
-
 This page describes most of the thinks you need to know when you're trying to create an addon or any kind of other mod, that depends on Woodwalkers.
 
 ## Api Levels
