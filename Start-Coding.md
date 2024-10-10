@@ -75,6 +75,7 @@ public class ExampleIntegration extends AbstractIntegration {
     /**
      * Called to add custom abilities via {@link AbilityRegistry}
      */
+    @Override
     public void registerAbilities() {
         AbilityRegistry.registerByClass(EnderDragon.class, new ShootDragonFireball<>());
     }
@@ -82,6 +83,7 @@ public class ExampleIntegration extends AbstractIntegration {
     /**
      * Called to add custom traits via {@link tocraft.walkers.traits.TraitRegistry TraitRegistry}
      */
+    @Override
     public void registerTraits() {
         TraitRegistry.registerByClass(Zombie.class, new BurnInDaylightTrait<>());
     }
@@ -89,12 +91,14 @@ public class ExampleIntegration extends AbstractIntegration {
     /**
      * Called to add custom variants via {@link tocraft.walkers.api.variant.TypeProviderRegistry TypeProviderRegistry}
      */
+    @Override
     public void registerTypeProvider() {
         TypeProviderRegistry.register(EntityType.WOLF, new WolfTypeProvider());
     }
     /**
      * Called to blacklist mods via {@link tocraft.walkers.api.blacklist.EntityBlacklist EntityBlacklist}
      */
+    @Override
     public void registerEntityBlacklist() {
         EntityBlacklist.registerByType(EntityType.WITHER);
     }
@@ -107,7 +111,7 @@ public class ExampleIntegration extends AbstractIntegration {
      * @param target the player that is morphed
      * @return whether the mob can attack the morphed player
      */
-    @SuppressWarnings("unused")
+    @Override
     public boolean mightAttackInnocent(Mob mob, Player target) {
         return mob.getTeam() == target.getTeam();
     }
