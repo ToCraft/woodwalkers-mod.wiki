@@ -55,7 +55,7 @@ This logic is meant to allow mod-compatible traits and abilities.
 
 You have to register integrations during the initialization step of your mod:
 ```java
-register(ExampleIntegration.MODID, ExampleIntegration::new);
+Integrations.register(ExampleIntegration.MODID, ExampleIntegration::new);
 ```
 
 The integration will only be loaded, if a mod with the specified ModID was found and loaded.
