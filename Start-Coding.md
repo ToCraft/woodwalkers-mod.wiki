@@ -204,3 +204,30 @@ public void initialize() {
     });
 }
 ```
+
+## EntityUpdater
+
+Update the shape entity using properties from the player.
+
+```java
+        EntityUpdaters.register(EntityType.WOLF, new EntityUpdater<Wolf>() {
+            @Override
+            public void update(Player from, Wolf to) {
+                // apply player attributes to the shape
+                to.animationPosition = from.animationPosition;
+            }
+        });
+```
+
+## EntityArms
+
+Obtain the ModelPart, that should be rendered as player hand.
+
+```java
+        EntityArms.register(HumanoidModel.class, new ClassArmProvider<HumanoidModel>() {
+            @Override
+            public ModelPart getArm(LivingEntity entity, HumanoidModel model) {
+                return model.rightArm;
+            }
+        });
+```
