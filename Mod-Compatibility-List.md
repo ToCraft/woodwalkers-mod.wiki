@@ -19,6 +19,10 @@ probably fully supported.
 
 ***
 
+### add support for Backported Wolves
+
+***
+
 ### Better Combat
 
 *Animations don't work in first person when morphed in order to prevent the player to see the head from the inside.*
@@ -84,6 +88,12 @@ probably fully supported.
 ### Illager Invasion
 
 *bosses are blacklisted*
+
+***
+
+### Irons Spellbooks
+
+*Summoned Vex blacklisted*
 
 ***
 
