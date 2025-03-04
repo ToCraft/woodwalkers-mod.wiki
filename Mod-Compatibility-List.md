@@ -13,6 +13,12 @@ probably fully supported.
 
 ***
 
+### Alex's Caves
+
+*Flying creatures are added.*
+
+***
+
 ### Amethyst Imbuement
 
 ***
@@ -20,6 +26,10 @@ probably fully supported.
 ### Aquamirae
 
 *bosses are blacklisted*
+
+***
+
+### add support for Backported Wolves
 
 ***
 
@@ -88,6 +98,12 @@ probably fully supported.
 ### Illager Invasion
 
 *bosses are blacklisted*
+
+***
+
+### Irons Spellbooks
+
+*Summoned Vex blacklisted*
 
 ***
 

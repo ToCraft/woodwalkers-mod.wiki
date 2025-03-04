@@ -174,6 +174,14 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
+### scalingStepHeight
+
+**Default:** true
+
+*Whether the player step height should be adjusted to the one of the mob.*
+
+***
+
 ### endermanAbilityTeleportDistance
 
 **Default:** 32

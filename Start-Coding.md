@@ -59,7 +59,7 @@ This logic is meant to allow mod-compatible traits and abilities.
 
 You have to register integrations during the initialization step of your mod:
 ```java
-register(ExampleIntegration.MODID, ExampleIntegration::new);
+Integrations.register(ExampleIntegration.MODID, ExampleIntegration::new);
 ```
 
 The integration will only be loaded, if a mod with the specified ModID was found and loaded.
@@ -79,6 +79,7 @@ public class ExampleIntegration extends AbstractIntegration {
     /**
      * Called to add custom abilities via {@link AbilityRegistry}
      */
+    @Override
     public void registerAbilities() {
         AbilityRegistry.registerByClass(EnderDragon.class, new ShootDragonFireball<>());
     }
@@ -86,6 +87,7 @@ public class ExampleIntegration extends AbstractIntegration {
     /**
      * Called to add custom traits via {@link tocraft.walkers.traits.TraitRegistry TraitRegistry}
      */
+    @Override
     public void registerTraits() {
         TraitRegistry.registerByClass(Zombie.class, new BurnInDaylightTrait<>());
     }
@@ -93,12 +95,14 @@ public class ExampleIntegration extends AbstractIntegration {
     /**
      * Called to add custom variants via {@link tocraft.walkers.api.variant.TypeProviderRegistry TypeProviderRegistry}
      */
+    @Override
     public void registerTypeProvider() {
         TypeProviderRegistry.register(EntityType.WOLF, new WolfTypeProvider());
     }
     /**
      * Called to blacklist mods via {@link tocraft.walkers.api.blacklist.EntityBlacklist EntityBlacklist}
      */
+    @Override
     public void registerEntityBlacklist() {
         EntityBlacklist.registerByType(EntityType.WITHER);
     }
@@ -111,7 +115,7 @@ public class ExampleIntegration extends AbstractIntegration {
      * @param target the player that is morphed
      * @return whether the mob can attack the morphed player
      */
-    @SuppressWarnings("unused")
+    @Override
     public boolean mightAttackInnocent(Mob mob, Player target) {
         return mob.getTeam() == target.getTeam();
     }
@@ -203,4 +207,31 @@ public void initialize() {
         }
     });
 }
+```
+
+## EntityUpdater
+
+Update the shape entity using properties from the player.
+
+```java
+        EntityUpdaters.register(EntityType.WOLF, new EntityUpdater<Wolf>() {
+            @Override
+            public void update(Player from, Wolf to) {
+                // apply player attributes to the shape
+                to.animationPosition = from.animationPosition;
+            }
+        });
+```
+
+## EntityArms
+
+Obtain the ModelPart, that should be rendered as player hand.
+
+```java
+        EntityArms.register(HumanoidModel.class, new ClassArmProvider<HumanoidModel>() {
+            @Override
+            public ModelPart getArm(LivingEntity entity, HumanoidModel model) {
+                return model.rightArm;
+            }
+        });
 ```

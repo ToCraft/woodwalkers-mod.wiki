@@ -95,6 +95,36 @@ e.g. Zombies burn in daylight
 
 ***
 
+## CantFreezeTrait
+
+Prevent freezing, e.g. through Powdered Snow.
+
+#### Icon
+
+<img src="https://minecraft.wiki/images/Packed_Ice_JE2_BE3.png" alt="drawing" width="64"/>
+
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
+
+```json
+{
+  "entity_types": [
+    "friendsandfoes:iceologer"
+
+  ],
+  "traits": [
+    {
+      "type": "walkers:cant_freeze"
+    }
+  ]
+}
+
+```
+
+</details>
+
+***
+
 ## CantInteractTrait
 
 e.g. Raiders can't interact with villagers
