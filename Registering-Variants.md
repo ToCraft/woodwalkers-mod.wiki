@@ -6,6 +6,158 @@ In this folder, you can create a JSON-file. I recommend naming it like `minecraf
 
 ***
 
+## Registry Variants
+
+As of Minecraft 1.21.5 some mobs have a custom registry for their variants.
+In order to make woodwalkers recognise those registries and map them to the correct entity types, you can create a file similiar to this one:
+```json
+{
+  "entity_type": "minecraft:wolf",
+  "type_provider": {
+    "fallback": 0,
+    "registry": "minecraft:wolf_variant"
+  }
+}
+```
+
+- `entity_type` - the entity type you want to register variants for
+- `fallback` - the variant id (registry index) minecraft defaults to when no valid NBT is given, optional
+- `registry` - the name of the minecraft registry that contains the valid variants
+
+***
+
+## Advanced NBT Method
+
+As of Walkers 6.4, there is a new option to register variants.
+
+At first,here's an example script for sheep (I've stripped it to 6 colors instead of 16):
+```json
+{
+  "entity_type": "minecraft:sheep",
+  "type_provider": {
+    "fallback": 0,
+    "variants": {
+      "0": {
+        "Color": 0
+      },
+      "1": {
+        "Color": 1
+      },
+      "2": {
+        "Color": 2
+      },
+      "3": {
+        "Color": 3
+      },
+      "4": {
+        "Color": 4
+      },
+      "5": {
+        "Color": 5
+      }
+    }
+  }
+}
+```
+
+Here, the `entity_type` is the type of entity you want to register variants for.
+In the `variants` tag of the `type_provider` tag a numerical increasing number (starting with 0) is matched to a series of NBT tags.
+Here, there is only one NBT tag matched to the variant ids- the `Color` tag of the sheep.
+You can determinate what tags to use by experimenting with Minecraft's `/summon` command: `/summon sheep ~ ~ ~ {Color:15}` will spawn a black sheep.
+
+The `fallback` key is optional and used to determinate the variant in case something goes wrong creating the entity.
+
+Of course it's also possible with multiple NBT Keys:
+```json
+{
+  "entity_type": "minecraft:bee",
+  "type_provider": {
+    "variants": {
+      "0": {
+        "HasStung": false,
+        "HasNectar": false
+      },
+      "1": {
+        "HasStung": true,
+        "HasNectar": false
+      },
+      "2": {
+        "HasStung": false,
+        "HasNectar": true
+      },
+      "3": {
+        "HasStung": true,
+        "HasNectar": true
+      }
+    }
+  }
+}
+```
+
+Using a string tag, the script could look similar to this one:
+```json
+{
+  "entity_type": "namespace:entity",
+  "type_provider": {
+    "variants": {
+      "0": {
+        "someNBTKey": "someValue",
+        "otherNBTKey": false
+      },
+      "1": {
+        "2ndNbtKey": "hello world",
+        "otherNBTKey": true
+      }
+    }
+  }
+}
+```
+
+Again, you'll notice that the NBT Tags don't have to be in every variant. Only the registered tag will be checked per variant.
+
+***
+
+## Custom Names for Variants
+
+If you like to specify a name for your Variant you can do so with the following:
+
+```json
+{
+  "entity_type": "minecraft:snow_golem",
+  "type_provider": {
+    "variants": {
+      "0": {
+        "Pumpkin": false
+      },
+      "1": {
+        "Pumpkin": true
+      }
+    },
+    "names": {
+      "0": "walkers.variants.minecraft.snow_golem.0"
+    }
+  }
+}
+```
+
+In this example, we'll continue the example from the [Boolean NBT Tags](#Boolean-NBT-Tags).
+You'll notice the `names` key. In it is a language key for the variant id `0` specified. Any variant id not specified will defer to the default entity name, in this example "Snow Golem".
+You can name the language keys whatever you want, though I recommend the layout `walkers.variants.<namespace>.<mob>.<id>`.
+
+Once you specified them, you also need to add them to a language file.
+For example I added this entry to the `en_us.json`:
+```json
+{
+  "walkers.variants.minecraft.snow_golem.0": "Headless %s"
+}
+```
+
+`%s` means, this will be replaced by the default name. In this example, you'll see an output of "Headless Snow Golem".
+
+***
+
+# Registering Variants in Woodwalkers before 6.4
+
 Here's an example for a Variant, which is based on another mob (e.g. you have a subclass of the sheep and want to apply sheep variants to it, too).
 
 ```json
@@ -65,10 +217,10 @@ Now, let's get to registering *custom* Variants.
 - `range` this is essentially the range of possible variants. Note that 0 is a variant and therefore counted. (e.g. there are 16 colors for sheep, therefore the range is 15)
 - `nbt` the NBT Tags you want to modify (Yes, you can modify multiple at once, see below for more details).
   - `nbt_type` specifies, what type of NBT Tag you want to modify.
-      - Possible entries are `BOOLEAN`, `INTEGER` and `STRING`.
-      - `BOOLEAN` doesn't require any extra arguments.
-      - `INTEGER` requires that `range` is specified.
-      - `STRING` requires that `parameters` is specified.
+    - Possible entries are `BOOLEAN`, `INTEGER` and `STRING`.
+    - `BOOLEAN` doesn't require any extra arguments.
+    - `INTEGER` requires that `range` is specified.
+    - `STRING` requires that `parameters` is specified.
   - `nbt_field` specifies the NBT Field, in this example `Pumpkin` since `/summon minecraft:snow_golem ~ ~ ~ {Pumpkin:true}` spawns a Snow Golem with a pumpkin and `/summon minecraft:snow_golem ~ ~ ~ {Pumpkin:false}` spawns one without one, therefore the `nbt_field` must be set to `Pumpkin`.
   - `is_mutable` this is only required for String Tags and is still a bit unstable.
   - `parameters` this is only required if the variant id shouldn't match the Tag Value (for Integer Tags) or for Strings to specify, what Variant id equals what String value (see below).
@@ -183,144 +335,3 @@ If the variant id equals `16` the sheep will have the `CustomName` `"\jeb_\"` be
 Note that it's important to specify parameters with multiple nbt tags. Every `jeb_`-sheep has technically a white color, so you have to specify the parameters for this.
 
 ***
-
-## Advanced NBT Method
-
-As of Walkers 4.4, there is a new option to register variants.
-So, previously, we created a file looking like this:
-
-```json
-{
-  "entity_type": "minecraft:snow_golem",
-  "type_provider": {
-    "fallback": 1,
-    "nbt": [
-      {
-        "nbt_type": "BOOLEAN",
-        "nbt_field": "Pumpkin"
-      }
-    ]
-  }
-}
-```
-
-Now, we can simplify those scripts. Here's an example (I've stripped it to 6 colors instead of 16):
-```json
-{
-  "entity_type": "minecraft:sheep",
-  "type_provider": {
-    "nbt": {
-      "variants": {
-        "0": {
-          "Color": 0
-        },
-        "1": {
-          "Color": 1
-        },
-        "2": {
-          "Color": 2
-        },
-        "3": {
-          "Color": 3
-        },
-        "4": {
-          "Color": 4
-        },
-        "5": {
-          "Color": 5
-        }
-      }
-    }
-  }
-}
-```
-
-You'll notice the new `variants` key and that the NBT is registered completely different. This allows datapack creators to register the NBT to the Variant, so it's easier to understand how the mod works.
-Of course it's also possible with multiple NBT Keys:
-```json
-{
-  "entity_type": "minecraft:bee",
-  "type_provider": {
-    "nbt": {
-      "variants": {
-        "0": {
-          "HasStung": false,
-          "HasNectar": false
-        },
-        "1": {
-          "HasStung": true,
-          "HasNectar": false
-        },
-        "2": {
-          "HasStung": false,
-          "HasNectar": true
-        },
-        "3": {
-          "HasStung": true,
-          "HasNectar": true
-        }
-      }
-    }
-  }
-}
-```
-
-Using a StringTag, the script would look like this:
-```json
-{
-  "entity_type": "namespace:entity",
-  "type_provider": {
-    "nbt": {
-      "variants": {
-        "0": {
-          "someNBTKey": "someValue",
-          "otherNBTKey": false
-        },
-        "1": {
-          "2ndNbtKey": "hello world",
-          "otherNBTKey": true
-        }
-      }
-    }
-  }
-}
-```
-
-Again, you'll notice that the NBT Tags don't have to be in every variant. Only the registered tag will be checked per variant.
-
-***
-
-## Custom Names for Variants
-
-If you like to specify a name for your Variant you can do so with the following:
-
-```json
-{
-  "entity_type": "minecraft:snow_golem",
-  "type_provider": {
-    "nbt": [
-      {
-        "nbt_type": "BOOLEAN",
-        "nbt_field": "Pumpkin"
-      }
-    ],
-    "names": {
-      "0": "walkers.variants.minecraft.snow_golem.0"
-    }
-  }
-}
-```
-
-In this example, we'll continue the example from the [Boolean NBT Tags](#Boolean-NBT-Tags).
-You'll notice the `names` key. In it is a language key for the variant id `0` specified. Any variant id not specified will defer to the default entity name, in this example "Snow Golem".
-You can name the language keys whatever you want, though I recommend the layout `walkers.variants.<namespace>.<mob>.<id>`.
-
-Once you specified them, you also need to add them to a language file.
-For example I added this entry to the `en_us.json`:
-```json
-{
-  "walkers.variants.minecraft.snow_golem.0": "Headless %s"
-}
-```
-
-`%s` means, this will be replaced by the default name. In this example, you'll see an output of "Headless Snow Golem".
