@@ -8,7 +8,7 @@ representing their ability cooldown in ticks.
 
 ## Generic Abilities
 
-Those are Abilities, that can be [registered via Datapacks](Registering%20Abilities).
+Those are Abilities, that can be [registered via Datapacks](Registering-Abilities).
 
 ### ClearEffectsAbility
 
@@ -225,6 +225,7 @@ for annoying your friends running across bridges in The Nether.*
 **Default Cooldown:** 0.5s
 
 *Shoot a barrage of [snowballs](https://minecraft.wiki/w/Snowball) at your enemy!*
+**Note: By default, the Snow Golem can't have abilities. You can change it by removing it from the [abilityBlacklist](Configuration#abilityBlacklist).**
 
 <details><summary>Example Implementation <i>(Click to expand)</i>
 </summary>
