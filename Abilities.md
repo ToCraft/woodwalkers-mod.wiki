@@ -443,5 +443,15 @@ a [supported block](https://minecraft.wiki/w/Sniffer#Behavior).*
 
 *Fire a non-destructive Wither Skull that deals massive damage to foes.*
 
-Note: By default, it's not possible to unlock the Ender Dragon. This can be changed
+Note: By default, it's not possible to unlock the Wither. This can be changed
 at [shapeblacklist in the config-file](Configuration#shapeblacklist).
+
+***
+
+### BreezeAbility
+
+#### Default for: Breeze
+
+**Default Cooldown:** 3s
+
+*Fire a wind charge towards your enemies or crouch to jump to the skies!*
