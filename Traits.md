@@ -362,6 +362,30 @@ This instant kills you if you get damage with a specific message.
 
 ***
 
+## InvulnerabilityTrait
+
+This makes the player invulnerable to every damage that is not tagged as `minecraft:bypasses_invulnerability`.
+
+<details><summary>Example Implementation <i>(Click to expand)</i>
+</summary>
+
+```json
+{
+  "entity_types": [
+    "minecraft:creaking"
+  ],
+  "traits": [
+    {
+      "type": "walkers:invulnerability"
+    }
+  ]
+}
+```
+
+</details>
+
+***
+
 ## MobEffectTrait
 
 Probably the most used trait. This applies a mob effect on the player or nearby ones.
