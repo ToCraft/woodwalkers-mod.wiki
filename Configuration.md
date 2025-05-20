@@ -261,6 +261,12 @@ This explains the config-file, saved as `config/walkers.json`.
 
 ***
 
+### traitBlacklist
+
+*Map entity types to a list of traits to disable the traits for the specified entity type, e.g. disable `walkers:reinforcements` for `minecraft:wolf`.*
+
+***
+
 ### entityBlacklist
 
 *Blacklist entity types (e.g. `minecraft:blaze`) to disable morphing into those.*
