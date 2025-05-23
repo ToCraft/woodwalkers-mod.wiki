@@ -12,7 +12,7 @@ representing their ability cooldown in ticks.
 
 ## Generic Abilities
 
-Those are Abilities, that can be [registered via Datapacks](Registering%20Abilities).
+Those are Abilities, that can be [registered via Datapacks](Registering-Abilities).
 
 ### ClearEffectsAbility
 
@@ -229,6 +229,7 @@ for annoying your friends running across bridges in The Nether.*
 **Default Cooldown:** 0.5s
 
 *Shoot a barrage of [snowballs](https://minecraft.wiki/w/Snowball) at your enemy!*
+**Note: By default, the Snow Golem can't have abilities. You can change it by removing it from the [abilityBlacklist](Configuration#abilityBlacklist).**
 
 <details><summary>Example Implementation <i>(Click to expand)</i>
 </summary>
@@ -447,5 +448,15 @@ a [supported block](https://minecraft.wiki/w/Sniffer#Behavior).*
 
 *Fire a non-destructive Wither Skull that deals massive damage to foes.*
 
-Note: By default, it's not possible to unlock the Ender Dragon. This can be changed
+Note: By default, it's not possible to unlock the Wither. This can be changed
 at [shapeblacklist in the config-file](Configuration#shapeblacklist).
+
+***
+
+### BreezeAbility
+
+#### Default for: Breeze
+
+**Default Cooldown:** 3s
+
+*Fire a wind charge towards your enemies or crouch to jump to the skies!*

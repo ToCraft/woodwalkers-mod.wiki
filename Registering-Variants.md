@@ -160,7 +160,7 @@ For example I added this entry to the `en_us.json`:
 
 ***
 
-# Registering Variants in Woodwalkers before 6.4
+## Registering Variants in Woodwalkers before 6.4
 
 Here's an example for a Variant, which is based on another mob (e.g. you have a subclass of the sheep and want to apply sheep variants to it, too).
 
@@ -188,7 +188,7 @@ A list of possible TypeProvider-Classes for 1.20.2 can be found in the [source c
 
 Now, let's get to registering *custom* Variants.
 
-## General File Structure
+### General File Structure
 
 ```json
 {
@@ -303,7 +303,7 @@ Now, we'll have a look at the keys again.
 
 ***
 
-## Variants with multiple NBT Tags
+### Variants with multiple NBT Tags
 
 If you've understood the above code, you'll find your way around this, too.
 

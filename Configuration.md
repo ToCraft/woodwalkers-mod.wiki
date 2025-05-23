@@ -2,7 +2,7 @@
 1. this unordered seed list will be replaced by toc as unordered list
 {:toc}
 
-This explains the config-file, saved as `config/walkers.json`.
+This explains the config-file, saved as `config/walkers.json5`.
 
 ***
 
@@ -262,6 +262,12 @@ This explains the config-file, saved as `config/walkers.json`.
 ### abilityBlacklist
 
 *Blacklist entity types (e.g. `minecraft:blaze`) to disable abilities for the specified mob.*
+
+***
+
+### traitBlacklist
+
+*Map entity types to a list of traits to disable the traits for the specified entity type, e.g. disable `walkers:reinforcements` for `minecraft:wolf`.*
 
 ***
 
