@@ -308,3 +308,9 @@ This explains the config-file, saved as `config/walkers.json5`.
 **Default:** true
 
 *Whether the player blacklist should prevent morphing.*
+
+***
+
+### blockEquipmentSlots
+
+*block equipment slots per entity type. Use '*' to select all entity types. Valid slots are: head, chest, legs, feet*
