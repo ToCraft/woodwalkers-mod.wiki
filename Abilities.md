@@ -460,3 +460,23 @@ at [shapeblacklist in the config-file](Configuration#shapeblacklist).
 **Default Cooldown:** 3s
 
 *Fire a wind charge towards your enemies or crouch to jump to the skies!*
+
+***
+
+### GoatAbility
+
+#### Default for: Goat
+
+**Default Cooldown:** 8.25s
+
+*Do a dash like a real goat!*
+
+***
+
+### GuardianAbility
+
+#### Default for: Guardian, Elder Guardian
+
+**Default Cooldown:** 8s
+
+*Create an underwater bubbles beam that deals 5 damage points!*
