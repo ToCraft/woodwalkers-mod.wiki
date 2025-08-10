@@ -49,7 +49,7 @@ Obtain any item just using your Ability!
     "minecraft:creeper"
   ],
   "ability": {
-    "type": "walkers:explosion",
+    "type": "walkers:get_item",
     "amount": 4
   }
 }
@@ -66,7 +66,7 @@ Obtain any item just using your Ability!
 
 **Default Cooldown:** 5s
 
-*Clear your effects like you drank a [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket#Usage)!*
+*Cause an explosion like a real creeper!*
 
 <details><summary>Example Implementation <i>(Click to expand)</i>
 </summary>
