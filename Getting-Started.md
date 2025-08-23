@@ -2,3 +2,7 @@ Search for your favourite mob in your world/on your server. Once you found it, p
 In case you want to change it again, change the config "unlockOverridesCurrentShape" to true, so you'll be able to override it at any time.
 
 You can switch your shape by pressing 'G'. Choose carefully! This choice is forever! Once chosen, you can't change it again! (But still, there's an OP-command and a config-option to reset your second shape after death...) 
+
+## Variants Menu
+
+Select a custom variant by opening the variants menu with 'V'. You can cycle through variants by scrolling with your mouse wheel. Confirm the variant by pressing 'V' again.
