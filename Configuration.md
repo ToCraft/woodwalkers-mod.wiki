@@ -2,6 +2,16 @@ This explains the config-file, saved as `config/walkers.json5`.
 
 ***
 
+### apiLevel
+
+**Default:** -1
+
+*ONLY use if you know what you're doing! This OVERWRITES the serverside API level and CAN cause mod addons to stop working properly! -1 - do not overwrite, 0 - api only, 1 - unlocking only, 2 - morphing only, 3 - morphing & variants menu only, 4 - everything*
+
+Also see [Start-Coding](Start-Coding#Api-Levels)
+
+***
+
 ### revoke2ndShapeOnDeath
 
 **Default:** false

@@ -17,6 +17,7 @@ ApiLevel.ON_API_LEVEL_CHANGE_EVENT.register(newLevel -> {
 
 
 Note that Api Levels can be modified by server-side mods and will be send to the client once they join the world.
+They can also be overwritten via a [config option](Configuration).
 
 
 To check for the current Api Level use this code:
