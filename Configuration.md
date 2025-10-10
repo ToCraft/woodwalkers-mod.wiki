@@ -52,11 +52,19 @@ Also see [Start-Coding](Start-Coding#Api-Levels)
 
 ***
 
-### hostilesForgetNewHostileShapedPlayer
+### hostilesIgnoreNotHostileShapedPlayer
 
 **Default:** false
 
-*Whether a hostile mob will stop targeting you after switching to a hostile mob shape.*
+*Whether hostile mobs ignore players, even if the player shapes into a not-hostile mob. Requires 'hostilesIgnoreHostileShapedPlayer' to be 'true'.*
+
+***
+
+### hostilesForgetNewShapedPlayer
+
+**Default:** false
+
+*Whether a hostile mob will stop targeting you after switching to a (hostile) mob shape.*
 
 ***
 
