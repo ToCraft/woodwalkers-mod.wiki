@@ -332,3 +332,19 @@ Also see [Start-Coding](Start-Coding#Api-Levels)
 ### blockEquipmentSlots
 
 *block equipment slots per entity type. Use '*' to select all entity types. Valid slots are: head, chest, legs, feet*
+
+***
+
+### show_variants_menu_guide
+
+**Default:** true
+
+*Show info on how to variants menu works.*
+
+***
+
+### emit_particles
+
+**Default:** true
+
+*emit particles on morph*
