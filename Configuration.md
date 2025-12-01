@@ -348,3 +348,12 @@ Also see [Start-Coding](Start-Coding#Api-Levels)
 **Default:** true
 
 *emit particles on morph*
+
+***
+
+### player_health
+
+**Default:** -1
+
+*The health that a normal player should have (e.g. 20). Set to -1 to use a cached one or if you don't know what this option does*
+
