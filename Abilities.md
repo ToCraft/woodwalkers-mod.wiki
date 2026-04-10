@@ -53,7 +53,7 @@ Obtain any item just using your Ability!
     "minecraft:creeper"
   ],
   "ability": {
-    "type": "walkers:explosion",
+    "type": "walkers:get_item",
     "amount": 4
   }
 }
@@ -70,7 +70,7 @@ Obtain any item just using your Ability!
 
 **Default Cooldown:** 5s
 
-*Clear your effects like you drank a [Milk Bucket](https://minecraft.wiki/w/Milk_Bucket#Usage)!*
+*Cause an explosion like a real creeper!*
 
 <details><summary>Example Implementation <i>(Click to expand)</i>
 </summary>
@@ -309,6 +309,15 @@ for annoying your friends running across bridges in The Nether.*
 
 These Abilities can't be registered via Datapacks and can only be implemented by modder.
 
+### AnimationAbility
+
+#### Default for: Cat (sitting), Evoker (casting), Panda (sitting), Piglin (dancing), Vex (charging)
+
+**Default Cooldown:** 0.5s
+
+*Toggle the "special" animation for some mobs!*
+
+***
 ### AngerAbility
 
 #### Default for: Neutral Mobs (e.g. Bee, Wolf)
@@ -335,7 +344,7 @@ These Abilities can't be registered via Datapacks and can only be implemented by
 
 **Default Cooldown:** 0.5s
 
-*Summon armor-piercing fangs or up to 8 Vexes (2 per use).*
+*Summon armor-piercing fangs or up to 8 Vexes (2 per use). Toggles the casting animation.*
 
 ***
 

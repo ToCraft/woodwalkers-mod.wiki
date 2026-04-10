@@ -6,6 +6,16 @@ This explains the config-file, saved as `config/walkers.json5`.
 
 ***
 
+### apiLevel
+
+**Default:** -1
+
+*ONLY use if you know what you're doing! This OVERWRITES the serverside API level and CAN cause mod addons to stop working properly! -1 - do not overwrite, 0 - api only, 1 - unlocking only, 2 - morphing only, 3 - morphing & variants menu only, 4 - everything*
+
+Also see [Start-Coding](Start-Coding#Api-Levels)
+
+***
+
 ### revoke2ndShapeOnDeath
 
 **Default:** false
@@ -46,11 +56,19 @@ This explains the config-file, saved as `config/walkers.json5`.
 
 ***
 
-### hostilesForgetNewHostileShapedPlayer
+### hostilesIgnoreNotHostileShapedPlayer
 
 **Default:** false
 
-*Whether a hostile mob will stop targeting you after switching to a hostile mob shape.*
+*Whether hostile mobs ignore players, even if the player shapes into a not-hostile mob. Requires 'hostilesIgnoreHostileShapedPlayer' to be 'true'.*
+
+***
+
+### hostilesForgetNewShapedPlayer
+
+**Default:** false
+
+*Whether a hostile mob will stop targeting you after switching to a (hostile) mob shape.*
 
 ***
 
@@ -318,3 +336,28 @@ This explains the config-file, saved as `config/walkers.json5`.
 ### blockEquipmentSlots
 
 *block equipment slots per entity type. Use '*' to select all entity types. Valid slots are: head, chest, legs, feet*
+
+***
+
+### show_variants_menu_guide
+
+**Default:** true
+
+*Show info on how to variants menu works.*
+
+***
+
+### emit_particles
+
+**Default:** true
+
+*emit particles on morph*
+
+***
+
+### player_health
+
+**Default:** -1
+
+*The health that a normal player should have (e.g. 20). Set to -1 to use a cached one or if you don't know what this option does*
+
